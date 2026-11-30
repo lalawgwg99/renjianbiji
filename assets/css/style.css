@@ -5,7 +5,7 @@
   --green:#1B1B18; --green-deep:#0F0F0D; --green-soft:#F0EAD9;
   --bluegray:#33414E; --gold:#B89B5E; --gold-soft:#B89B5E;
   --serif:"Noto Serif TC","Noto Serif",Georgia,"Songti TC",serif;
-  --sans:"Noto Sans TC",-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+  --sans:"ZevHeiTC-N Web","Noto Sans TC",-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
   --max:1120px; --art:720px;
 }
 *{box-sizing:border-box}
