@@ -362,12 +362,19 @@ body.warm-paper .to-top{background:#FCF7E9;border-color:#D2C4A0}
 .buy-links{border-top:1px solid var(--line2);margin:38px 0 6px;padding-top:18px}
 .buy-links .eyebrow{margin:0 0 6px}
 .buy-row{font-family:var(--serif);font-size:17px;line-height:1.9;color:var(--ink2);margin:0}
-.buy-row a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold);padding:2px 1px}
+.buy-row a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold);padding:6px 2px}
 .buy-row a:hover{color:var(--gold)}
 .buy-note{font-size:13px;color:var(--muted);line-height:1.7;margin:6px 0 0}
+/* buy links on /books/ shelf cards (2026-12-07, option C): quiet text row under each card */
+.shelf-card-main{display:block}
+.shelf-card-main:hover{text-decoration:none}
+.shelf-buy{font-family:var(--sans);font-size:13px;color:var(--muted);margin:6px 0 0;line-height:1.6}
+.shelf-buy a{color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--gold);padding:6px 2px}
+.shelf-buy a:hover{color:var(--gold)}
+.books-buy-note{font-size:13px;color:var(--muted);line-height:1.7;margin:4px 0 0}
 /* ---------- print / save as PDF: hide chrome, keep title/body/figures/cross-era/sources, force light ---------- */
 @media print{
-  .site-header,.progress,.progress-label,.audio-player,.resume-listen,.article-tools,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links{display:none!important}
+  .site-header,.progress,.progress-label,.audio-player,.resume-listen,.article-tools,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links,.shelf-buy,.books-buy-note{display:none!important}
   body{background:#fff!important;color:#000!important}
   :root,body.dark-read,body.warm-paper{--paper:#fff;--paper2:#fff;--card:#fff;--ink:#000;--ink2:#222;--muted:#555;--line:#999;--line2:#888;--gold:#7a5c14;--green:#000}
   body.dark-read a,body.warm-paper a{color:#000}
