@@ -28,6 +28,7 @@ h1,h2,h3{font-weight:700;line-height:1.35}
 .brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .brand:hover{text-decoration:none}
 .brand-seal{width:34px;height:34px;flex:0 0 34px;background:var(--green);color:#FDFCF8;display:grid;place-items:center;font-size:19px;font-weight:700;border-radius:4px}
+.brand-seal-img{width:34px;height:34px;flex:0 0 34px;border-radius:8px;display:block}
 .brand-name{font-size:19px;font-weight:700;letter-spacing:.14em;color:var(--ink);line-height:1.1}
 .brand-sub{display:block;font-family:var(--sans);font-size:8.5px;letter-spacing:.3em;color:var(--muted);font-weight:600;margin-top:2px;text-transform:uppercase}
 .main-nav{display:flex;gap:2px;margin-left:auto;align-items:center}
