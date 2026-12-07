@@ -360,9 +360,9 @@
     updateShelfArrows();
   }
 
-  /* audio player (2.3 + 2c): zh article pages only. Play/pause, click-to-seek
-     track, speed cycle 1.0 -> 1.25 -> 1.5 -> 2.0 -> 0.8, Media Session API,
-     auto-play next article (data-next) on ended. */
+  /* audio player v3 (2026-12-07): bilingual; in-place queue (no page hops,
+     so mobile autoplay policies never break 連播), sleep timer with fade-out,
+     sticky mini bar, Media Session next/prev, persisted rate + queue toggle. */
   var ap = document.querySelector('.audio-player');
   if (ap) {
     var au = ap.querySelector('audio');
@@ -370,101 +370,238 @@
     var track = ap.querySelector('.ap-track');
     var fill = ap.querySelector('.ap-fill');
     var curEl = ap.querySelector('.ap-cur');
+    var totalEl = ap.querySelector('.ap-total');
+    var narratorEl = ap.querySelector('.ap-narrator');
+    var nowEl = ap.querySelector('.ap-now');
+    var nextLabel = ap.querySelector('.ap-next-label');
     var rateBtn = ap.querySelector('.ap-rate');
-    var RATES = [1, 1.25, 1.5, 2, 0.8];
+    var sleepBtn = ap.querySelector('.ap-sleep');
+    var queueBtn = ap.querySelector('.ap-queue');
+    var prevBtn = ap.querySelector('.ap-prev');
+    var nextBtn = ap.querySelector('.ap-next');
+    var mini = document.querySelector('.ap-mini');
+    var miniPlay = mini ? mini.querySelector('.apm-play') : null;
+    var miniTitle = mini ? mini.querySelector('.apm-title a') : null;
+    var miniCur = mini ? mini.querySelector('.apm-cur') : null;
+    var miniTotal = mini ? mini.querySelector('.apm-total') : null;
+    var miniNext = mini ? mini.querySelector('.apm-next') : null;
+    var miniProg = mini ? mini.querySelector('.apm-progress') : null;
+    var lang = ap.getAttribute('data-lang') || 'zh';
+    var zh = lang === 'zh';
+    var T = zh ? { sleep:'睡眠定時', sleepEnd:'播完本篇停', queueOn:'連播：開', queueOff:'連播：關', nextPre:'下一篇：', last:'已是最後一篇', first:'已是第一篇' }
+               : { sleep:'Sleep timer', sleepEnd:'Stop after this', queueOn:'Autoplay: on', queueOff:'Autoplay: off', nextPre:'Next: ', last:'End of queue', first:'Start of queue' };
+    var queue = [];
+    try { queue = JSON.parse(document.getElementById('sf-queue').textContent) || []; } catch (e) {}
+    var curSlug = ap.getAttribute('data-slug') || '';
+    var idx = 0;
+    for (var qi = 0; qi < queue.length; qi++) { if (queue[qi].slug === curSlug) { idx = qi; break; } }
+    var RATES = [1, 1.25, 1.5, 2, 0.8, 0.75];
     var rateIdx = 0;
-    function apFmt(s){ s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
-    function apSync(){
-      var d = au.duration || parseFloat(ap.getAttribute('data-duration')) || 0;
+    try { var sr = parseFloat(localStorage.getItem('sf-rate') || '1'); var ri = RATES.indexOf(sr); if (ri >= 0) rateIdx = ri; } catch (e) {}
+    var queueOn = true;
+    try { queueOn = localStorage.getItem('sf-queue-on') !== '0'; } catch (e) {}
+    var started = false;
+    var sleepMode = 0; /* 0=off, minutes>0, -1=stop after this track */
+    var sleepDeadline = 0;
+    var fadeTimer = null;
+    function fmt(s){ s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+    function cur(){ return queue[idx] || null; }
+    function setPlayGlyph(){
+      var g = au.paused ? '▶' : '❚❚';
+      if (playBtn) playBtn.textContent = g;
+      if (miniPlay) miniPlay.textContent = g;
+    }
+    function syncUI(){
+      var d = au.duration || (cur() ? cur().dur : 0) || 0;
       var c = au.currentTime || 0;
-      if (fill) fill.style.width = (d > 0 ? (c / d) * 100 : 0) + '%';
-      if (curEl) curEl.textContent = apFmt(c);
+      var pct = d > 0 ? (c / d) * 100 : 0;
+      if (fill) fill.style.width = pct + '%';
+      if (miniProg) miniProg.style.width = pct + '%';
+      if (curEl) curEl.textContent = fmt(c);
+      if (miniCur) miniCur.textContent = fmt(c);
+      if (totalEl && d > 0) totalEl.textContent = fmt(d);
+      if (miniTotal && d > 0) miniTotal.textContent = fmt(d);
       if (track) track.setAttribute('aria-valuenow', String(Math.floor(c)));
+      if ('mediaSession' in navigator && navigator.mediaSession.setPositionState && d > 0) {
+        try { navigator.mediaSession.setPositionState({ duration: d, position: Math.min(c, d), playbackRate: au.playbackRate || 1 }); } catch (e) {}
+      }
+    }
+    function refreshLabels(){
+      var c = cur();
+      if (!c) return;
+      if (narratorEl) narratorEl.textContent = c.narrator || '';
+      if (nowEl) {
+        nowEl.hidden = c.slug === curSlug && !started;
+        var a = nowEl.querySelector('a');
+        if (a) { a.href = c.page; a.textContent = c.title; }
+      }
+      if (miniTitle) { miniTitle.href = c.page; miniTitle.textContent = c.title; }
+      if (nextLabel) nextLabel.textContent = idx + 1 < queue.length ? T.nextPre + queue[idx + 1].title : T.last;
+      if (prevBtn) prevBtn.disabled = idx <= 0;
+      if (nextBtn) nextBtn.disabled = idx >= queue.length - 1;
+      if (miniNext) miniNext.disabled = idx >= queue.length - 1;
+      if ('mediaSession' in navigator) {
+        try {
+          navigator.mediaSession.metadata = new MediaMetadata({ title: c.title, artist: zh ? 'SlowFolio 人間手札' : 'SlowFolio', album: 'Slowfolio', artwork: [{ src: '/assets/icon-512.png', sizes: '512x512', type: 'image/png' }] });
+        } catch (e) {}
+      }
     }
     var lastSave = 0;
-    function apSave(force){
+    function savePos(force){
       try {
         var now = Date.now();
         if (!force && now - lastSave < 5000) return;
         lastSave = now;
-        var h1t = document.querySelector('h1');
-        localStorage.setItem('sf-last-listen', JSON.stringify({ slug: au.getAttribute('data-slug') || '', url: window.location.pathname, title: h1t ? h1t.textContent.trim() : document.title, seconds: Math.floor(au.currentTime) }));
+        var c = cur(); if (!c) return;
+        localStorage.setItem('sf-last-listen', JSON.stringify({ slug: c.slug, url: c.page, title: c.title, seconds: Math.floor(au.currentTime), lang: lang }));
       } catch (e) {}
     }
-    if (playBtn) playBtn.addEventListener('click', function(){ if (au.paused) { playBtn.textContent = '…'; var pr = au.play(); if (pr && pr.catch) pr.catch(function(){ playBtn.textContent = '▶'; }); } else { au.pause(); } });
-    au.addEventListener('play', function(){ if (playBtn) playBtn.textContent = '❚❚'; });
-    au.addEventListener('pause', function(){ if (playBtn) playBtn.textContent = '▶'; });
-    au.addEventListener('waiting', function(){ if (playBtn) playBtn.textContent = '…'; });
-    au.addEventListener('playing', function(){ if (playBtn) playBtn.textContent = '❚❚'; });
-    au.addEventListener('ended', function(){
-      if (playBtn) playBtn.textContent = '▶';
-      au.currentTime = 0; apSync();
-      try { localStorage.removeItem('sf-last-listen'); } catch (e) {}
-      var nxt = null;
-      try {
-        var pl = JSON.parse(localStorage.getItem('sf-playlist') || 'null');
-        if (pl && pl.length) {
-          var idx = pl.indexOf(window.location.pathname);
-          if (idx >= 0 && idx + 1 < pl.length) { nxt = pl[idx + 1]; }
-          else { localStorage.removeItem('sf-playlist'); }
-        }
-      } catch (e) {}
-      if (!nxt) nxt = au.getAttribute('data-next');
-      if (nxt) {
-        try { sessionStorage.setItem('sf-autoplay', '1'); } catch (e) {}
-        window.location.href = nxt;
+    function loadTrack(i, autoplay){
+      if (i < 0 || i >= queue.length) return;
+      idx = i;
+      var c = cur();
+      au.src = c.audio;
+      au.playbackRate = RATES[rateIdx];
+      au.volume = 1;
+      refreshLabels();
+      syncUI();
+      if (autoplay) { var p = au.play(); if (p && p.catch) p.catch(function(){ setPlayGlyph(); }); }
+    }
+    function togglePlay(){
+      if (au.paused) {
+        if (playBtn) playBtn.textContent = '…';
+        var p = au.play(); if (p && p.catch) p.catch(function(){ setPlayGlyph(); });
+      } else { au.pause(); }
+    }
+    function stopSleep(){
+      sleepMode = 0; sleepDeadline = 0;
+      if (fadeTimer) { clearInterval(fadeTimer); fadeTimer = null; }
+      au.volume = 1;
+      if (sleepBtn) { sleepBtn.textContent = T.sleep; sleepBtn.setAttribute('aria-pressed', 'false'); }
+    }
+    function armSleep(){
+      if (fadeTimer) { clearInterval(fadeTimer); fadeTimer = null; }
+      if (sleepMode > 0) {
+        sleepDeadline = Date.now() + sleepMode * 60000;
+        fadeTimer = setInterval(function(){
+          var remain = (sleepDeadline - Date.now()) / 1000;
+          if (sleepBtn) sleepBtn.textContent = fmt(Math.max(0, remain));
+          if (remain <= 15) au.volume = Math.max(0, remain / 15);
+          if (remain <= 0) { au.pause(); stopSleep(); }
+        }, 500);
       }
+    }
+    if (playBtn) playBtn.addEventListener('click', togglePlay);
+    if (miniPlay) miniPlay.addEventListener('click', togglePlay);
+    if (prevBtn) prevBtn.addEventListener('click', function(){ loadTrack(idx - 1, !au.paused); });
+    if (nextBtn) nextBtn.addEventListener('click', function(){ loadTrack(idx + 1, true); });
+    if (miniNext) miniNext.addEventListener('click', function(){ loadTrack(idx + 1, true); });
+    au.addEventListener('play', function(){ started = true; setPlayGlyph(); });
+    au.addEventListener('pause', function(){ setPlayGlyph(); savePos(true); });
+    au.addEventListener('waiting', function(){ if (playBtn) playBtn.textContent = '…'; if (miniPlay) miniPlay.textContent = '…'; });
+    au.addEventListener('playing', function(){ started = true; setPlayGlyph(); });
+    au.addEventListener('ended', function(){
+      try { localStorage.removeItem('sf-last-listen'); } catch (e) {}
+      if (sleepMode === -1) { stopSleep(); au.currentTime = 0; setPlayGlyph(); syncUI(); return; }
+      if (queueOn && idx + 1 < queue.length) { loadTrack(idx + 1, true); return; }
+      au.currentTime = 0; setPlayGlyph(); syncUI();
     });
-    au.addEventListener('timeupdate', apSync);
-    au.addEventListener('loadedmetadata', apSync);
+    au.addEventListener('timeupdate', function(){ syncUI(); savePos(false); });
+    au.addEventListener('loadedmetadata', syncUI);
     if (track) track.addEventListener('click', function(ev){
       var r = track.getBoundingClientRect();
-      var d = au.duration || parseFloat(ap.getAttribute('data-duration')) || 0;
+      var d = au.duration || (cur() ? cur().dur : 0) || 0;
       if (d > 0) au.currentTime = Math.max(0, Math.min(1, (ev.clientX - r.left) / r.width)) * d;
-      apSync();
+      syncUI();
     });
     if (track) track.addEventListener('keydown', function(ev){
       var d = au.duration || 0;
-      if (ev.key === 'ArrowRight') { au.currentTime = Math.min(d, au.currentTime + 10); apSync(); ev.preventDefault(); }
-      if (ev.key === 'ArrowLeft') { au.currentTime = Math.max(0, au.currentTime - 10); apSync(); ev.preventDefault(); }
+      if (ev.key === 'ArrowRight') { au.currentTime = Math.min(d, au.currentTime + 10); syncUI(); ev.preventDefault(); }
+      if (ev.key === 'ArrowLeft') { au.currentTime = Math.max(0, au.currentTime - 10); syncUI(); ev.preventDefault(); }
     });
     if (rateBtn) rateBtn.addEventListener('click', function(){
       rateIdx = (rateIdx + 1) % RATES.length;
       au.playbackRate = RATES[rateIdx];
       rateBtn.textContent = RATES[rateIdx].toFixed(2).replace(/0$/, '') + 'x';
+      try { localStorage.setItem('sf-rate', String(RATES[rateIdx])); } catch (e) {}
     });
-    au.addEventListener('timeupdate', function(){ apSave(false); });
-    au.addEventListener('pause', function(){ apSave(true); });
+    if (sleepBtn) sleepBtn.addEventListener('click', function(){
+      var modes = [0, 15, 30, 45, 60, -1];
+      var mi = modes.indexOf(sleepMode);
+      sleepMode = modes[(mi + 1) % modes.length];
+      au.volume = 1;
+      if (sleepMode === 0) { stopSleep(); return; }
+      sleepBtn.setAttribute('aria-pressed', 'true');
+      sleepBtn.textContent = sleepMode === -1 ? T.sleepEnd : fmt(sleepMode * 60);
+      armSleep();
+    });
+    if (queueBtn) queueBtn.addEventListener('click', function(){
+      queueOn = !queueOn;
+      queueBtn.textContent = queueOn ? T.queueOn : T.queueOff;
+      queueBtn.setAttribute('aria-pressed', queueOn ? 'true' : 'false');
+      try { localStorage.setItem('sf-queue-on', queueOn ? '1' : '0'); } catch (e) {}
+    });
+    /* series playlist (slug list) overrides the track queue */
+    function applySeriesQueue(slugs){
+      fetch('/assets/audio-index.json').then(function(r){ return r.json(); }).then(function(aidx){
+        var q = [];
+        slugs.forEach(function(sl){
+          var ent = aidx[sl] && aidx[sl][lang];
+          if (ent) q.push({ slug: sl, title: ent.t, audio: ent.a, page: ent.p, dur: ent.d, narrator: ent.n });
+        });
+        if (q.length) {
+          queue = q;
+          idx = 0;
+          for (var i = 0; i < q.length; i++) { if (q[i].slug === curSlug) { idx = i; break; } }
+          refreshLabels();
+        }
+      }).catch(function(){});
+    }
     try {
-      var pl0 = JSON.parse(localStorage.getItem('sf-playlist') || 'null');
-      if (pl0 && pl0.indexOf(window.location.pathname) < 0) localStorage.removeItem('sf-playlist');
+      var pl = JSON.parse(localStorage.getItem('sf-playlist') || 'null');
+      if (pl && pl.length && pl.indexOf(curSlug) >= 0) applySeriesQueue(pl);
+      else if (pl) localStorage.removeItem('sf-playlist');
     } catch (e) {}
+    /* resume seek from #listen=<seconds> */
     var lm = location.hash.match(/^#listen=(\d+(?:\.\d+)?)$/);
     if (lm) {
       var seekTo = parseFloat(lm[1]);
       var applySeek = function(){
-        var d = au.duration || parseFloat(ap.getAttribute('data-duration')) || 0;
-        if (d > 0) { au.currentTime = Math.max(0, Math.min(d - 1, seekTo)); apSync(); }
+        var d = au.duration || (cur() ? cur().dur : 0) || 0;
+        if (d > 0) { au.currentTime = Math.max(0, Math.min(d - 1, seekTo)); syncUI(); }
       };
       if (au.readyState >= 1) applySeek(); else au.addEventListener('loadedmetadata', applySeek, { once: true });
     }
     if ('mediaSession' in navigator) {
       try {
-        var h1 = document.querySelector('h1');
-        navigator.mediaSession.metadata = new MediaMetadata({ title: (h1 ? h1.textContent : document.title).trim(), artist: 'SlowFolio 人間手札', album: 'Slowfolio' });
         navigator.mediaSession.setActionHandler('play', function(){ au.play(); });
         navigator.mediaSession.setActionHandler('pause', function(){ au.pause(); });
         navigator.mediaSession.setActionHandler('seekto', function(d){ if (d && typeof d.seekTime === 'number') au.currentTime = d.seekTime; });
+        navigator.mediaSession.setActionHandler('nexttrack', function(){ loadTrack(idx + 1, true); });
+        navigator.mediaSession.setActionHandler('previoustrack', function(){ loadTrack(idx - 1, true); });
       } catch (e) {}
     }
+    /* sticky mini bar follows the main player out of view */
+    if (mini && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          mini.hidden = en.isIntersecting || !started;
+        });
+      }, { threshold: 0.05 });
+      io.observe(ap);
+    }
+    au.playbackRate = RATES[rateIdx];
+    if (rateBtn) rateBtn.textContent = RATES[rateIdx].toFixed(2).replace(/0$/, '') + 'x';
+    if (queueBtn) { queueBtn.textContent = queueOn ? T.queueOn : T.queueOff; queueBtn.setAttribute('aria-pressed', queueOn ? 'true' : 'false'); }
+    refreshLabels();
+    syncUI();
     try {
-      if (sessionStorage.getItem('sf-autoplay') === '1') {
+      var wantPlay = sessionStorage.getItem('sf-autoplay') === '1' || /[?&]play=1/.test(location.search);
+      if (wantPlay) {
         sessionStorage.removeItem('sf-autoplay');
-        var p = au.play();
-        if (p && p.catch) p.catch(function(){});
+        var p0 = au.play(); if (p0 && p0.catch) p0.catch(function(){});
       }
     } catch (e) {}
-    apSync();
   }
 
   /* resume listening strip (batch 7): home page only; series play button. */
@@ -493,10 +630,11 @@
       pb.addEventListener('click', function(){
         try {
           var list = JSON.parse(pb.getAttribute('data-playlist') || '[]');
-          if (list.length) {
+          var first = pb.getAttribute('data-first');
+          if (list.length && first) {
             localStorage.setItem('sf-playlist', JSON.stringify(list));
             try { sessionStorage.setItem('sf-autoplay', '1'); } catch (e) {}
-            window.location.href = list[0];
+            window.location.href = first + '?play=1';
           }
         } catch (e) {}
       });
