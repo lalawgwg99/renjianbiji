@@ -368,8 +368,9 @@ body.warm-paper .to-top{background:#FCF7E9;border-color:#D2C4A0}
 /* buy links on /books/ shelf cards (2026-12-07, option C): quiet text row under each card */
 .shelf-card-main{display:block}
 .shelf-card-main:hover{text-decoration:none}
-.shelf-buy{font-family:var(--sans);font-size:13px;color:var(--muted);margin:6px 0 0;line-height:1.6;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
-.shelf-buy a{color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--gold);padding:6px 2px;white-space:nowrap}
+.shelf-buy{font-family:var(--sans);font-size:13px;color:var(--muted);margin:6px 0 0;line-height:1.6;display:flex;gap:8px}
+.shelf-buy a{flex:1;text-align:center;color:var(--ink2);text-decoration:none;padding:8px 2px;white-space:nowrap}
+.shelf-buy a span{border-bottom:1px solid var(--gold);padding-bottom:2px}
 .shelf-buy a:hover{color:var(--gold)}
 .books-buy-note{font-size:13px;color:var(--muted);line-height:1.7;margin:4px 0 0}
 /* ---------- print / save as PDF: hide chrome, keep title/body/figures/cross-era/sources, force light ---------- */
