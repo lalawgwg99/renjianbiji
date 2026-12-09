@@ -410,6 +410,8 @@
       var g = au.paused ? '▶' : '❚❚';
       if (playBtn) playBtn.textContent = g;
       if (miniPlay) miniPlay.textContent = g;
+      ap.classList.toggle('is-playing', !au.paused);
+      if (mini) mini.classList.toggle('is-playing', !au.paused);
     }
     function syncUI(){
       var d = au.duration || (cur() ? cur().dur : 0) || 0;
