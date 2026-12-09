@@ -109,7 +109,7 @@ h1,h2,h3{font-weight:700;line-height:1.35}
 .shelf::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
 .shelf-card{flex:0 0 168px;scroll-snap-align:start}
 .shelf-card:hover{text-decoration:none}
-.shelf-card img{width:100%;aspect-ratio:2/3;object-fit:contain;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 18px rgba(27,27,24,.12)}
+.shelf-card img{width:100%;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 18px rgba(27,27,24,.12)}
 .shelf-card h3{font-size:16px;margin:12px 0 2px;line-height:1.4;color:var(--ink)}
 .shelf-card:hover h3{color:var(--green)}
 .shelf-card p{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0}
