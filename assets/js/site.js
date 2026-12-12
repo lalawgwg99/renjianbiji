@@ -199,6 +199,20 @@
       try { localStorage.setItem(key, on ? '1' : '0'); } catch(e){}
     });
   }
+  /* like (heart, count not shown) */
+  var lk = document.querySelector('.like-btn');
+  if (lk) {
+    var lkey = 'sf-like-' + lk.getAttribute('data-slug');
+    var lq = document.querySelector('.like-q');
+    function likedUI(){ lk.classList.add('liked'); lk.setAttribute('aria-pressed','true'); if (lq) lq.textContent = lk.getAttribute('data-thanks'); }
+    try { if (localStorage.getItem(lkey) === '1') likedUI(); } catch(e){}
+    lk.addEventListener('click', function(){
+      if (lk.classList.contains('liked')) return;
+      likedUI();
+      try { localStorage.setItem(lkey, '1'); } catch(e){}
+      try { fetch('/api/like', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({slug: lk.getAttribute('data-slug')})}); } catch(e){}
+    });
+  }
   /* print / save as PDF */
   var pb = document.getElementById('print-btn');
   if (pb) pb.addEventListener('click', function(){ window.print(); });

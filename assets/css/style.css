@@ -258,6 +258,13 @@ h1,h2,h3{font-weight:700;line-height:1.35}
 .policy th{background:var(--paper2);white-space:nowrap}
 .article-body .cross-ref{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-family:var(--sans);font-size:14px;line-height:1.8;color:var(--muted)}
 .article-body .cross-ref a{color:var(--ink2)}
+.like-row{margin-top:40px;text-align:center;font-family:var(--sans)}
+.like-q{display:block;font-size:14px;color:var(--muted);letter-spacing:.08em;margin-bottom:10px}
+.like-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 26px;background:none;border:1px solid var(--line2);border-radius:999px;font-family:var(--sans);font-size:15px;color:var(--ink2);cursor:pointer;transition:border-color .25s,color .25s,transform .15s}
+.like-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;transition:fill .25s,stroke .25s}
+.like-btn:active{transform:scale(.96)}
+.like-btn.liked{border-color:var(--gold);color:var(--gold)}
+.like-btn.liked svg{fill:var(--gold);stroke:var(--gold)}
 .rel{border-top:1px solid var(--line);margin-top:40px;padding-top:28px}
 .rel h2{font-size:21px;margin:0 0 18px}
 .rel-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -414,7 +421,7 @@ body.dark-read .ap-mini .apm-play{background:#EDE9DB;color:#151613}
 .books-buy-note{font-size:13px;color:var(--muted);line-height:1.7;margin:4px 0 0}
 /* ---------- print / save as PDF: hide chrome, keep title/body/figures/cross-era/sources, force light ---------- */
 @media print{
-  .site-header,.progress,.progress-label,.audio-player,.ap-mini,.resume-listen,.article-tools,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links,.shelf-buy,.books-buy-note,.cross-ref{display:none!important}
+  .site-header,.progress,.progress-label,.audio-player,.ap-mini,.resume-listen,.article-tools,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links,.shelf-buy,.books-buy-note,.cross-ref,.like-row{display:none!important}
   body{background:#fff!important;color:#000!important}
   :root,body.dark-read,body.warm-paper{--paper:#fff;--paper2:#fff;--card:#fff;--ink:#000;--ink2:#222;--muted:#555;--line:#999;--line2:#888;--gold:#7a5c14;--green:#000}
   body.dark-read a,body.warm-paper a{color:#000}
