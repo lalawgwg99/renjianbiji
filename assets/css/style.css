@@ -440,7 +440,7 @@ body.dark-read .ap-mini .apm-play{background:#EDE9DB;color:#151613}
 .cover-strip a+a{border-left:1px solid var(--line)}
 .cover-strip a:hover{text-decoration:none;color:var(--gold)}
 .cover-strip small{display:block;font-family:var(--sans);font-size:14px;color:var(--gold);font-weight:700;letter-spacing:.22em;margin-bottom:6px}
-@media(max-width:760px){.cover-hero{grid-template-columns:1fr}.cover-art{order:-1;padding:30px 20px}.cover-art img{max-height:44svh}.cover-text{min-height:0;padding:30px 16px 38px}.cover-text h1{font-size:40px}.cover-slogan{margin-bottom:22px}.cover-strip{grid-template-columns:1fr}.cover-strip a+a{border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:760px){.cover-hero{grid-template-columns:1fr}.cover-art{order:-1;padding:30px 20px}.cover-art img{max-height:44svh}.cover-text{min-height:0;padding:30px 22px 38px}.cover-text h1{font-size:40px}.cover-slogan{margin-bottom:22px}.cover-strip{grid-template-columns:1fr}.cover-strip a+a{border-left:0;border-top:1px solid var(--line)}}
 body.dark-read .cover-hero{background:#1D1E1B;border-color:#2C2C28}
 body.dark-read .cover-strip{background:#151613;border-color:#2C2C28}
 body.dark-read .cover-strip a{color:#EDE9DB}
