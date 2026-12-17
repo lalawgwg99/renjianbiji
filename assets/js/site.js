@@ -787,3 +787,22 @@
       try { window.getSelection().removeAllRanges(); } catch (e) {}
     });
   })();
+
+  /* home cover ambience (2026-12-17 video pilot): muted loop behind the
+     book cover. Lazy via IntersectionObserver + data-src so it never
+     competes with the hero image (LCP); skipped entirely under
+     prefers-reduced-motion or Save-Data, leaving the static poster/dark
+     panel. Pauses when scrolled out of view. */
+  var amb = document.querySelector('video.cover-amb');
+  if (amb && !window.matchMedia('(prefers-reduced-motion: reduce)').matches &&
+      !(navigator.connection && navigator.connection.saveData)) {
+    var ambLoad = function(){
+      if (!amb.src) { amb.src = amb.getAttribute('data-src'); }
+      var p = amb.play(); if (p && p.catch) p.catch(function(){});
+    };
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function(es){
+        es.forEach(function(e){ if (e.isIntersecting) ambLoad(); else if (!amb.paused) amb.pause(); });
+      }, {threshold: 0.1}).observe(amb);
+    } else { ambLoad(); }
+  }
