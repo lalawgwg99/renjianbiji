@@ -19,6 +19,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [《漫步華爾街》：一隻黑猩猩的飛鏢，贏了半個世紀](https://slowfolio.app/articles/random-walk-wall-street/): 1973 年出版時，指數基金還不存在；50 週年增訂版繁中封面宣稱全球暢銷超過 200 萬冊。截至 2026 年 6 月底，15 年來 90.5% 的美國大型股主動基金輸給指數——記分板站在誰那邊？
 - [《心態致勝》：一句「你好聰明」，為什麼可能害了孩子](https://slowfolio.app/articles/mindset-dweck/): 2006 年出版，繁中版封面宣稱全球熱銷 180 萬冊（出版社文案，未經稽核）。成長心態進了全世界的教室與公司，但幾十萬人的統合分析說，效果比宣傳小得多——小到什麼程度，還剩下什麼？
 - [埃及金字塔如何建成：麵包、啤酒與一本運石帳](https://slowfolio.app/articles/how-pyramids-built/): 古夫金字塔原高約 146.6 公尺、約 230 萬塊石頭——數字全是估計。真正把石頭送上天的，是一座勞工城、一條尼羅河航線，和一份督工的逐日記錄。
 - [為什麼珍珠奶茶誕生在台灣](https://slowfolio.app/articles/why-bubble-tea-taiwan/): 兩家茶館、一場官司，與一杯被全世界複製的茶
@@ -28,10 +29,8 @@
 - [為什麼台灣有這麼多機車：每 100 人 62.7 台的島](https://slowfolio.app/articles/why-taiwan-so-many-scooters/): 登記機車約 1,466 萬輛、每百人 62.7 台創新高。機車王國不是文化奇蹟，是進口禁令、國產化政策、10 分鐘生活圈與遲到的公共運輸，一起寫成的答案。
 - [《三體》：向宇宙按下回覆的人](https://slowfolio.app/articles/three-body-problem/): 2008 年單行本出版，繁中版宣稱全球突破 3,000 萬套（出版社文案，未經稽核）。2015 年英文版拿下雨果獎最佳長篇——它把文革創傷、三體混沌與黑暗森林，寫成華文科幻走向世界的入口。
 - [《心流》：快樂不是休息來的——一個戰火童年長出的專注科學](https://slowfolio.app/articles/flow-csikszentmihalyi/): 1990 年出版，累計銷量查不到可靠數字，訃聞稱譯成 20 多種語言。它把攀岩者、棋手與外科醫生共同描述的專注，寫成正向心理學的起點——也留下測量與黑暗面的未解問題。
-- [為什麼房貸選 30 年：一個數字如何綁住一代人的現金流](https://slowfolio.app/articles/why-30-year-mortgage/): 30 年期不是自然法則：1934 年美國 FHA 上限只有 20 年，1948 年才允許新建住宅 30 年，1954 年擴及既有住宅。台灣 2026 年第 2 季新增房貸平均已達 27 年創新高。這個數字停在 30，是算術的拐點，也是把一生排進月付金的選擇。
 
 ## 暢銷書深讀（最近 10 本）
-- [《牧羊少年奇幻之旅》：只賣了 900 本的書，如何賣到全世界](https://slowfolio.app/articles/the-alchemist/)
 - [《時間簡史》：一本多數人沒讀完、卻改變了宇宙想像的書](https://slowfolio.app/articles/brief-history-of-time/)
 - [《達文西密碼》：把美術館變成解謎場的小說，如何賣出 8,000 萬冊](https://slowfolio.app/articles/da-vinci-code/)
 - [《智慧型股票投資人》：巴菲特 19 歲讀的書，為什麼活了 75 年](https://slowfolio.app/articles/intelligent-investor/)
@@ -41,6 +40,7 @@
 - [《晶片戰爭》：出版 3 天後，戰爭真的開始了](https://slowfolio.app/articles/chip-war/)
 - [《真確》：世界比你想的美好，但這句話只對了一半](https://slowfolio.app/articles/factfulness/)
 - [《心態致勝》：一句「你好聰明」，為什麼可能害了孩子](https://slowfolio.app/articles/mindset-dweck/)
+- [《漫步華爾街》：一隻黑猩猩的飛鏢，贏了半個世紀](https://slowfolio.app/articles/random-walk-wall-street/)
 
 # SlowFolio (English)
 
@@ -61,6 +61,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [A Random Walk Down Wall Street: A Chimpanzee's Darts, Winning for Half a Century](https://slowfolio.app/en/articles/random-walk-wall-street/): Published in 1973, before index funds existed; the Taiwan 50th-anniversary cover claims over two million copies worldwide. Over the fifteen years to June 2026, 90.5 percent of U.S. large-cap active funds trailed the index — whose side is the scoreboard on?
 - [Mindset: Why 'You're So Smart' Can Hurt a Child](https://slowfolio.app/en/articles/mindset-dweck/): Published in 2006; the Taiwan cover claims 1.8 million copies worldwide (publisher copy, unaudited). Growth mindset entered classrooms and companies everywhere, but meta-analyses of hundreds of thousands say the effect is far smaller than advertised — how much smaller, and what remains?
 - [How Were the Egyptian Pyramids Built? Bread, Beer and a Stone Ledger](https://slowfolio.app/en/articles/how-pyramids-built/): Khufu's pyramid rose about 146.6 metres from some 2.3 million blocks — every figure an estimate. What truly lifted the stone was a workers' town, a Nile shipping route, and one inspector's daily log.
 - [Why Was Bubble Tea Invented in Taiwan?](https://slowfolio.app/en/articles/why-bubble-tea-taiwan/): Two teahouses, one lawsuit, and a drink the world learned to copy
@@ -70,4 +71,3 @@
 - [Why Does Taiwan Have So Many Scooters? 62.7 for Every 100 People](https://slowfolio.app/en/articles/why-taiwan-so-many-scooters/): About 14.66 million registered scooters — 62.7 per 100 people, a record high. The scooter kingdom is not a cultural quirk but the product of import bans, local-content policy, ten-minute neighborhoods and late-arriving public transit.
 - [The Three-Body Problem: The Woman Who Answered the Universe](https://slowfolio.app/en/articles/three-body-problem/): Published in book form in 2008; the Traditional Chinese edition claims more than 30 million sets worldwide, a publisher figure, unaudited. The English translation won the 2015 Hugo Award for Best Novel — Cultural Revolution trauma, three-body chaos and the dark forest, carrying Chinese science fiction to the world.
 - [Flow: Happiness Is Not Rest — The Science of Absorption Born in a Wartime Childhood](https://slowfolio.app/en/articles/flow-csikszentmihalyi/): Published in 1990, with no reliable cumulative sales figure we could find; obituaries say it was translated into more than twenty languages. It turned the absorption climbers, chess players and surgeons described into the starting point of positive psychology — and left open questions of measurement and a dark side.
-- [Why Mortgages Run Thirty Years: How One Number Binds a Generation's Cash Flow](https://slowfolio.app/en/articles/why-30-year-mortgage/): Thirty years is not a law of nature: the FHA cap was twenty years in 1934, thirty was allowed for new homes only in 1948 and existing homes in 1954. Taiwan's average new mortgage reached a record twenty-seven years in the second quarter of 2026. Thirty is where the arithmetic bends — and where a life gets scheduled into monthly payments.
