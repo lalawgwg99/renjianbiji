@@ -1,0 +1,73 @@
+# SlowFolio 人間手札
+
+> 理解歷史，也理解我們自己。查證過的繁體中文長文：歷史、文明、錢與人性、科學、人與社會、台灣，以及暢銷書深讀。每篇附英文版與朗讀音檔，年代、數字、人名先查證，查不到就明說。
+
+## 入口
+- [首頁](https://slowfolio.app/)
+- [暢銷書深讀](https://slowfolio.app/books/)
+- [全部文章](https://slowfolio.app/articles/)
+- [深度專題](https://slowfolio.app/series/)
+- [知識探索中心](https://slowfolio.app/explore/)
+- [關於](https://slowfolio.app/about/)
+
+## 六大主題
+- [歷史與文明](https://slowfolio.app/category/history/)
+- [錢與人性](https://slowfolio.app/category/money/)
+- [科學與世界](https://slowfolio.app/category/science/)
+- [人與社會](https://slowfolio.app/category/society/)
+- [經典與思想](https://slowfolio.app/category/books/)
+- [台灣](https://slowfolio.app/category/taiwan/)
+
+## 代表文章
+- [埃及金字塔如何建成：麵包、啤酒與一本運石帳](https://slowfolio.app/articles/how-pyramids-built/): 古夫金字塔原高約 146.6 公尺、約 230 萬塊石頭——數字全是估計。真正把石頭送上天的，是一座勞工城、一條尼羅河航線，和一份督工的逐日記錄。
+- [為什麼珍珠奶茶誕生在台灣](https://slowfolio.app/articles/why-bubble-tea-taiwan/): 兩家茶館、一場官司，與一杯被全世界複製的茶
+- [《真確》：世界比你想的美好，但這句話只對了一半](https://slowfolio.app/articles/factfulness/): 2018 年出版，作者漢斯．羅斯林已在前一年逝世。蓋茲送它給全美畢業生，繁中版封面宣稱暢銷 500 萬冊（出版社文案，未經稽核）。8 年後回頭看：它的地圖對在哪，又漏了什麼？
+- [《晶片戰爭》：出版 3 天後，戰爭真的開始了](https://slowfolio.app/articles/chip-war/): 2022 年 10 月 4 日出版，3 天後美國對中國祭出晶片出口管制。它拿下《金融時報》年度商業圖書與外交關係協會金獎，繁中版 2025 年再出增訂版——一張把台灣畫在正中央的世界地圖。
+- [為什麼聖誕節在 12 月 25 日：一個算出來的生日](https://slowfolio.app/articles/why-christmas-december-25/): 聖經沒寫耶穌的生日。12 月 25 日是 3 世紀的算術、4 世紀羅馬教會的決定，太陽節的故事至今只是推測——一個日期如何被選定，然後被全世界過了 1,700 年。
+- [為什麼台灣有這麼多機車：每 100 人 62.7 台的島](https://slowfolio.app/articles/why-taiwan-so-many-scooters/): 登記機車約 1,466 萬輛、每百人 62.7 台創新高。機車王國不是文化奇蹟，是進口禁令、國產化政策、10 分鐘生活圈與遲到的公共運輸，一起寫成的答案。
+- [《三體》：向宇宙按下回覆的人](https://slowfolio.app/articles/three-body-problem/): 2008 年單行本出版，繁中版宣稱全球突破 3,000 萬套（出版社文案，未經稽核）。2015 年英文版拿下雨果獎最佳長篇——它把文革創傷、三體混沌與黑暗森林，寫成華文科幻走向世界的入口。
+- [《心流》：快樂不是休息來的——一個戰火童年長出的專注科學](https://slowfolio.app/articles/flow-csikszentmihalyi/): 1990 年出版，累計銷量查不到可靠數字，訃聞稱譯成 20 多種語言。它把攀岩者、棋手與外科醫生共同描述的專注，寫成正向心理學的起點——也留下測量與黑暗面的未解問題。
+- [為什麼房貸選 30 年：一個數字如何綁住一代人的現金流](https://slowfolio.app/articles/why-30-year-mortgage/): 30 年期不是自然法則：1934 年美國 FHA 上限只有 20 年，1948 年才允許新建住宅 30 年，1954 年擴及既有住宅。台灣 2026 年第 2 季新增房貸平均已達 27 年創新高。這個數字停在 30，是算術的拐點，也是把一生排進月付金的選擇。
+- [為什麼台灣人愛存定期：一個島把安全感存在銀行裡](https://slowfolio.app/articles/why-taiwan-loves-time-deposits/): 2001 年郵局的錢將近 7 成鎖進定期儲金，2025 年一般定期存款餘額約 9.65 兆元。這不是保守，是一套制度與記憶養出來的反射：從標會、郵局存簿到 300 萬元存款保險，台灣人存的不是利息，是不必被迫做決定的自由。
+
+## 暢銷書深讀（最近 10 本）
+- [《從0到1》：競爭是給輸家的——一本教人逃離競爭的書](https://slowfolio.app/articles/zero-to-one/)
+- [《牧羊少年奇幻之旅》：只賣了 900 本的書，如何賣到全世界](https://slowfolio.app/articles/the-alchemist/)
+- [《時間簡史》：一本多數人沒讀完、卻改變了宇宙想像的書](https://slowfolio.app/articles/brief-history-of-time/)
+- [《達文西密碼》：把美術館變成解謎場的小說，如何賣出 8,000 萬冊](https://slowfolio.app/articles/da-vinci-code/)
+- [《智慧型股票投資人》：巴菲特 19 歲讀的書，為什麼活了 75 年](https://slowfolio.app/articles/intelligent-investor/)
+- [《刻意練習》：一萬小時不是他說的——原創者親自收回口號的書](https://slowfolio.app/articles/peak/)
+- [《心流》：快樂不是休息來的——一個戰火童年長出的專注科學](https://slowfolio.app/articles/flow-csikszentmihalyi/)
+- [《三體》：向宇宙按下回覆的人](https://slowfolio.app/articles/three-body-problem/)
+- [《晶片戰爭》：出版 3 天後，戰爭真的開始了](https://slowfolio.app/articles/chip-war/)
+- [《真確》：世界比你想的美好，但這句話只對了一半](https://slowfolio.app/articles/factfulness/)
+
+# SlowFolio (English)
+
+> Understand history, and understand ourselves. Verified long reads on history, civilization, money and human nature, science, society, Taiwan, and deep reads of bestselling books. Every article has a Chinese edition and an audio version.
+
+## Entry points
+- [Home](https://slowfolio.app/en/)
+- [Bestseller Deep Reads](https://slowfolio.app/en/books/)
+- [All Articles](https://slowfolio.app/en/articles/)
+- [Series](https://slowfolio.app/en/series/)
+
+## Themes
+- [History & Civilization](https://slowfolio.app/en/category/history/)
+- [Money & Human Nature](https://slowfolio.app/en/category/money/)
+- [Science & the World](https://slowfolio.app/en/category/science/)
+- [People & Society](https://slowfolio.app/en/category/society/)
+- [Classics & Ideas](https://slowfolio.app/en/category/books/)
+- [Taiwan](https://slowfolio.app/en/category/taiwan/)
+
+## Recent articles
+- [How Were the Egyptian Pyramids Built? Bread, Beer and a Stone Ledger](https://slowfolio.app/en/articles/how-pyramids-built/): Khufu's pyramid rose about 146.6 metres from some 2.3 million blocks — every figure an estimate. What truly lifted the stone was a workers' town, a Nile shipping route, and one inspector's daily log.
+- [Why Was Bubble Tea Invented in Taiwan?](https://slowfolio.app/en/articles/why-bubble-tea-taiwan/): Two teahouses, one lawsuit, and a drink the world learned to copy
+- [Factfulness: Things Are Better Than You Think — and That Is Only Half True](https://slowfolio.app/en/articles/factfulness/): Published in 2018, a year after Hans Rosling's death. Gates gave it to America's graduates; the Taiwan cover claims 5 million copies (publisher copy, unaudited). Eight years on: where was its map right, and what did it miss?
+- [Chip War: Three Days After Publication, the War Began](https://slowfolio.app/en/articles/chip-war/): Published on October 4, 2022; three days later Washington imposed chip export controls on China. Winner of the Financial Times Business Book of the Year and the CFR Arthur Ross gold medal, with an expanded Taiwan edition in 2025 — a world map with Taiwan at its center.
+- [Why Is Christmas on December 25? A Birthday by Arithmetic](https://slowfolio.app/en/articles/why-christmas-december-25/): The Bible never gives Jesus a birthday. December 25 came from third-century arithmetic and a fourth-century Roman decision, while the sun-festival story remains speculation — how a date was chosen, then kept by the whole world for 1,700 years.
+- [Why Does Taiwan Have So Many Scooters? 62.7 for Every 100 People](https://slowfolio.app/en/articles/why-taiwan-so-many-scooters/): About 14.66 million registered scooters — 62.7 per 100 people, a record high. The scooter kingdom is not a cultural quirk but the product of import bans, local-content policy, ten-minute neighborhoods and late-arriving public transit.
+- [The Three-Body Problem: The Woman Who Answered the Universe](https://slowfolio.app/en/articles/three-body-problem/): Published in book form in 2008; the Traditional Chinese edition claims more than 30 million sets worldwide, a publisher figure, unaudited. The English translation won the 2015 Hugo Award for Best Novel — Cultural Revolution trauma, three-body chaos and the dark forest, carrying Chinese science fiction to the world.
+- [Flow: Happiness Is Not Rest — The Science of Absorption Born in a Wartime Childhood](https://slowfolio.app/en/articles/flow-csikszentmihalyi/): Published in 1990, with no reliable cumulative sales figure we could find; obituaries say it was translated into more than twenty languages. It turned the absorption climbers, chess players and surgeons described into the starting point of positive psychology — and left open questions of measurement and a dark side.
+- [Why Mortgages Run Thirty Years: How One Number Binds a Generation's Cash Flow](https://slowfolio.app/en/articles/why-30-year-mortgage/): Thirty years is not a law of nature: the FHA cap was twenty years in 1934, thirty was allowed for new homes only in 1948 and existing homes in 1954. Taiwan's average new mortgage reached a record twenty-seven years in the second quarter of 2026. Thirty is where the arithmetic bends — and where a life gets scheduled into monthly payments.
+- [Why Taiwan Loves Time Deposits: An Island That Banks Its Sense of Safety](https://slowfolio.app/en/articles/why-taiwan-loves-time-deposits/): In 2001 nearly seven-tenths of postal savings sat in time deposits; by 2025 general time deposits alone held about NT$9.65 trillion. This is not conservatism but a reflex raised by institutions and memory — from rotating savings circles to the post office passbook to NT$3 million of deposit insurance. What is being saved is not interest, but freedom from forced decisions.
