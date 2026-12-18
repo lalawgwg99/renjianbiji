@@ -424,6 +424,17 @@ body.dark-read .ap-mini .apm-play{background:#EDE9DB;color:#151613}
 .shelf-buy a:hover{color:var(--gold-text)}
 .books-buy-note{font-size:14px;color:var(--muted);line-height:1.7;margin:4px 0 0}
 
+/* takeaways + FAQ (2026-12-18): hairlines only, no box */
+.takeaways{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);margin:26px 0 8px;padding:16px 2px 14px}
+.takeaways .eyebrow{margin:0 0 10px}
+.takeaways ul{margin:0;padding-left:1.2em}
+.takeaways li{font-size:15.5px;line-height:1.85;color:var(--ink2);margin:0 0 6px}
+.takeaways li::marker{color:var(--gold-text)}
+.faq{border-top:1px solid var(--line2);margin:38px 0 0;padding-top:20px}
+.faq h2{font-size:22px;margin:0 0 14px}
+.faq h3{font-size:17px;line-height:1.6;margin:20px 0 6px}
+.faq p{font-size:15.5px;line-height:1.85;color:var(--ink2);margin:0}
+@media(max-width:640px){.takeaways li,.faq p{font-size:15px}}
 /* ---------- B magazine cover home hero (2026-12-14, chosen by owner) ---------- */
 .cover-hero{display:grid;grid-template-columns:1.15fr .85fr;background:var(--paper2);border-bottom:1px solid var(--line)}
 .cover-text{padding:clamp(36px,5vw,72px) clamp(20px,5vw,72px);display:flex;flex-direction:column;justify-content:center;min-height:min(78svh,760px)}
