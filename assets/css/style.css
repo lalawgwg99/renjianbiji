@@ -424,6 +424,24 @@ body.dark-read .ap-mini .apm-play{background:#EDE9DB;color:#151613}
 .shelf-buy a:hover{color:var(--gold-text)}
 .books-buy-note{font-size:14px;color:var(--muted);line-height:1.7;margin:4px 0 0}
 
+/* discuss + next read (2026-12-19): hairlines only, no box; choice buttons are
+   the one allowed interactive outline (circle-select), >=44px touch */
+.discuss{border-top:1px solid var(--line2);margin:38px 0 0;padding-top:20px}
+.discuss .eyebrow{margin:0 0 8px}
+.discuss-q{font-family:var(--serif);font-size:20px;line-height:1.65;color:var(--ink);margin:0 0 16px}
+.discuss-opts{display:flex;gap:12px;flex-wrap:wrap}
+.discuss-opt{flex:1 1 220px;min-height:52px;padding:12px 18px;background:none;border:1px solid var(--line2);border-radius:2px;font-family:var(--sans);font-size:15.5px;line-height:1.55;color:var(--ink2);cursor:pointer;text-align:left;transition:border-color .25s,color .25s,background .25s}
+.discuss-opt:hover{border-color:var(--gold)}
+.discuss-opt.chosen{border-color:var(--gold-text);color:var(--gold-text);background:var(--paper2);font-weight:700}
+.discuss-resp{font-size:14.5px;color:var(--muted);line-height:1.7;margin:12px 0 0;min-height:1.7em}
+.next-read{border-top:1px solid var(--line2);margin:38px 0 0;padding-top:20px}
+.next-read .eyebrow{margin:0 0 8px}
+.next-read a{display:block;min-height:44px;color:var(--ink);text-decoration:none}
+.next-read a:hover .next-title{color:var(--gold-text)}
+.next-title{font-family:var(--serif);font-size:24px;font-weight:700;line-height:1.45;display:block}
+.next-sub{font-size:15px;line-height:1.75;color:var(--ink2);display:block;margin-top:6px}
+.next-go{font-family:var(--sans);font-size:14.5px;font-weight:700;color:var(--gold-text);display:inline-block;margin-top:10px;border-bottom:2px solid var(--gold);padding-bottom:3px}
+@media(max-width:640px){.discuss-q{font-size:18px}.next-title{font-size:21px}.discuss-opt{flex-basis:100%}}
 /* takeaways + FAQ (2026-12-18): hairlines only, no box */
 .takeaways{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);margin:26px 0 8px;padding:16px 2px 14px}
 .takeaways .eyebrow{margin:0 0 10px}
@@ -464,7 +482,7 @@ body.dark-read .cover-strip a{color:#EDE9DB}
 body.dark-read .cover-text h1 a{color:#EDE9DB}
 /* ---------- print / save as PDF: hide chrome, keep title/body/figures/cross-era/sources, force light ---------- */
 @media print{
-  .site-header,.progress,.progress-label,.audio-player,.ap-mini,.resume-listen,.article-tools,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links,.shelf-buy,.books-buy-note,.cross-ref,.like-row,.crosslink{display:none!important}
+  .site-header,.progress,.progress-label,.audio-player,.ap-mini,.resume-listen,.article-tools,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links,.shelf-buy,.books-buy-note,.cross-ref,.like-row,.crosslink,.discuss,.next-read{display:none!important}
   body{background:#fff!important;color:#000!important}
   :root,body.dark-read,body.warm-paper{--paper:#fff;--paper2:#fff;--card:#fff;--ink:#000;--ink2:#222;--muted:#555;--line:#999;--line2:#888;--gold:#7a5c14;--gold-text:#7a5c14;--green:#000}
   body.dark-read a,body.warm-paper a{color:#000}

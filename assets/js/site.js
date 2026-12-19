@@ -213,6 +213,27 @@
       try { fetch('/api/like', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({slug: lk.getAttribute('data-slug')})}); } catch(e){}
     });
   }
+  /* discuss: two-choice question, local only, no fake counts (2026-12-19) */
+  var disc = document.querySelector('.discuss');
+  if (disc) {
+    var dkey = 'sf-discuss-' + disc.getAttribute('data-slug');
+    var dopts = disc.querySelectorAll('.discuss-opt');
+    var dresp = disc.querySelector('.discuss-resp');
+    function dUI(idx){
+      dopts.forEach(function(b, i){
+        b.classList.toggle('chosen', i === idx);
+        b.setAttribute('aria-pressed', i === idx ? 'true' : 'false');
+      });
+      if (dresp && idx >= 0) dresp.textContent = disc.getAttribute('data-resp');
+    }
+    try { var saved = localStorage.getItem(dkey); if (saved === '0' || saved === '1') dUI(parseInt(saved, 10)); } catch(e){}
+    dopts.forEach(function(b, i){
+      b.addEventListener('click', function(){
+        dUI(i);
+        try { localStorage.setItem(dkey, String(i)); } catch(e){}
+      });
+    });
+  }
   /* print / save as PDF */
   var pb = document.getElementById('print-btn');
   if (pb) pb.addEventListener('click', function(){ window.print(); });
