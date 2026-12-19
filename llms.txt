@@ -19,6 +19,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [《恆毅力》：西點野獸營裡，聰明的人先下山嗎](https://slowfolio.app/articles/grit-duckworth/): 2016 年出版，繁中版封面宣稱長踞紐約時報暢銷榜超過 3 年（出版社文案，未經稽核）。恆毅力進了教室與企業，但 66,807 人的統合分析說，它與盡責性幾乎是同一個人——還剩下什麼？
 - [為什麼要有護照：一本小冊子，如何決定你能不能走](https://slowfolio.app/articles/why-passports-exist/): 附照片的標準護照小冊子，1920 年才在巴黎定型，距今約一百年。它先是國王的保護信，在 19 世紀幾乎消失，戰後被全面恢復，從此決定每個人能去哪裡。
 - [為什麼台灣有這麼多高山：一座還在被擠出來的島](https://slowfolio.app/articles/why-taiwan-so-many-mountains/): 山地占 70%、3,000 公尺以上高峰 268 座起跳，玉山 3,952 公尺。兩塊板塊每年靠近 8.2 公分，山一邊長高、一邊被雨搬走——台灣還沒定型。
 - [《漫步華爾街》：一隻黑猩猩的飛鏢，贏了半個世紀](https://slowfolio.app/articles/random-walk-wall-street/): 1973 年出版時，指數基金還不存在；50 週年增訂版繁中封面宣稱全球暢銷超過 200 萬冊。截至 2026 年 6 月底，15 年來 90.5% 的美國大型股主動基金輸給指數——記分板站在誰那邊？
@@ -28,10 +29,8 @@
 - [《真確》：世界比你想的美好，但這句話只對了一半](https://slowfolio.app/articles/factfulness/): 2018 年出版，作者漢斯．羅斯林已在前一年逝世。蓋茲送它給全美畢業生，繁中版封面宣稱暢銷 500 萬冊（出版社文案，未經稽核）。8 年後回頭看：它的地圖對在哪，又漏了什麼？
 - [《晶片戰爭》：出版 3 天後，戰爭真的開始了](https://slowfolio.app/articles/chip-war/): 2022 年 10 月 4 日出版，3 天後美國對中國祭出晶片出口管制。它拿下《金融時報》年度商業圖書與外交關係協會金獎，繁中版 2025 年再出增訂版——一張把台灣畫在正中央的世界地圖。
 - [為什麼聖誕節在 12 月 25 日：一個算出來的生日](https://slowfolio.app/articles/why-christmas-december-25/): 聖經沒寫耶穌的生日。12 月 25 日是 3 世紀的算術、4 世紀羅馬教會的決定，太陽節的故事至今只是推測——一個日期如何被選定，然後被全世界過了 1,700 年。
-- [為什麼台灣有這麼多機車：每 100 人 62.7 台的島](https://slowfolio.app/articles/why-taiwan-so-many-scooters/): 登記機車約 1,466 萬輛、每百人 62.7 台創新高。機車王國不是文化奇蹟，是進口禁令、國產化政策、10 分鐘生活圈與遲到的公共運輸，一起寫成的答案。
 
 ## 暢銷書深讀（最近 10 本）
-- [《時間簡史》：一本多數人沒讀完、卻改變了宇宙想像的書](https://slowfolio.app/articles/brief-history-of-time/)
 - [《達文西密碼》：把美術館變成解謎場的小說，如何賣出 8,000 萬冊](https://slowfolio.app/articles/da-vinci-code/)
 - [《智慧型股票投資人》：巴菲特 19 歲讀的書，為什麼活了 75 年](https://slowfolio.app/articles/intelligent-investor/)
 - [《刻意練習》：一萬小時不是他說的——原創者親自收回口號的書](https://slowfolio.app/articles/peak/)
@@ -41,6 +40,7 @@
 - [《真確》：世界比你想的美好，但這句話只對了一半](https://slowfolio.app/articles/factfulness/)
 - [《心態致勝》：一句「你好聰明」，為什麼可能害了孩子](https://slowfolio.app/articles/mindset-dweck/)
 - [《漫步華爾街》：一隻黑猩猩的飛鏢，贏了半個世紀](https://slowfolio.app/articles/random-walk-wall-street/)
+- [《恆毅力》：西點野獸營裡，聰明的人先下山嗎](https://slowfolio.app/articles/grit-duckworth/)
 
 # SlowFolio (English)
 
@@ -61,6 +61,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [Grit: At West Point's Beast Barracks, Do the Smart Turn Back First?](https://slowfolio.app/en/articles/grit-duckworth/): Published in 2016; the Taiwan cover claims more than three years on the New York Times bestseller list (publisher copy, unaudited). Grit entered classrooms and companies, but a meta-analysis of 66,807 people says it is nearly the same person as conscientiousness — what remains?
 - [Why Do Passports Exist?](https://slowfolio.app/en/articles/why-passports-exist/): The standard photo booklet was fixed in Paris only in 1920, barely a century ago. First a king’s letter of protection, nearly abolished in the nineteenth century, restored after the war — it now decides where each of us may go.
 - [Why Does Taiwan Have So Many High Mountains?](https://slowfolio.app/en/articles/why-taiwan-so-many-mountains/): Mountains cover 70% of the island, with at least 268 peaks above 3,000 metres and Yushan at 3,952. Two plates close by 8.2 centimetres a year; the peaks rise and are washed away at once. Taiwan is still being made.
 - [A Random Walk Down Wall Street: A Chimpanzee's Darts, Winning for Half a Century](https://slowfolio.app/en/articles/random-walk-wall-street/): Published in 1973, before index funds existed; the Taiwan 50th-anniversary cover claims over two million copies worldwide. Over the fifteen years to June 2026, 90.5 percent of U.S. large-cap active funds trailed the index — whose side is the scoreboard on?
@@ -70,4 +71,3 @@
 - [Factfulness: Things Are Better Than You Think — and That Is Only Half True](https://slowfolio.app/en/articles/factfulness/): Published in 2018, a year after Hans Rosling's death. Gates gave it to America's graduates; the Taiwan cover claims 5 million copies (publisher copy, unaudited). Eight years on: where was its map right, and what did it miss?
 - [Chip War: Three Days After Publication, the War Began](https://slowfolio.app/en/articles/chip-war/): Published on October 4, 2022; three days later Washington imposed chip export controls on China. Winner of the Financial Times Business Book of the Year and the CFR Arthur Ross gold medal, with an expanded Taiwan edition in 2025 — a world map with Taiwan at its center.
 - [Why Is Christmas on December 25? A Birthday by Arithmetic](https://slowfolio.app/en/articles/why-christmas-december-25/): The Bible never gives Jesus a birthday. December 25 came from third-century arithmetic and a fourth-century Roman decision, while the sun-festival story remains speculation — how a date was chosen, then kept by the whole world for 1,700 years.
-- [Why Does Taiwan Have So Many Scooters? 62.7 for Every 100 People](https://slowfolio.app/en/articles/why-taiwan-so-many-scooters/): About 14.66 million registered scooters — 62.7 per 100 people, a record high. The scooter kingdom is not a cultural quirk but the product of import bans, local-content policy, ten-minute neighborhoods and late-arriving public transit.
