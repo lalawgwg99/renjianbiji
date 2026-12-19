@@ -248,8 +248,8 @@ h1,h2,h3{font-weight:700;line-height:1.35}
 .src-grade{display:inline-block;font-family:var(--sans);font-size:11px;font-weight:700;line-height:1;border:1px solid;border-radius:999px;padding:3px 7px;margin-left:8px;vertical-align:2px;white-space:nowrap}
 .grade-A{color:#1D5C38;border-color:#1D5C38}
 .grade-B{color:#33414E;border-color:#33414E}
-.grade-C{color:#8A6D1B;border-color:#B89B5E}
-.grade-D{color:#6E7268;border-color:#9A9A8E}
+.grade-C{color:#7A5C14;border-color:#B89B5E}
+.grade-D{color:#6B675B;border-color:#B3AFA2}
 .src-legend{font-family:var(--sans);font-size:12.5px;color:var(--muted);line-height:1.7;margin-top:10px}
 .policy table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:14px;line-height:1.7;margin:10px 0 22px}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
@@ -282,7 +282,7 @@ h1,h2,h3{font-weight:700;line-height:1.35}
    reported bug: .toc a / .sources li / .rel-list h3 a kept light-mode dark ink
    (#232823 / #3C423B) on a dark background, and the sticky header was
    rgba(..., .96) so scrolled headings ghosted through it. */
-body.dark-read{--paper:#151613;--paper2:#1D1E1B;--card:#1D1E1B;--ink:#EDE9DB;--ink2:#D8D4C6;--muted:#B3AFA2;--line:#2C2C28;--line2:#3A3A34;--gold:#D8C98A;--gold-text:#D8C98A;background:#151613;color:#E9E5D8}
+body.dark-read{--paper:#151613;--paper2:#151613;--card:#151613;--ink:#EDE9DB;--ink2:#D8D4C6;--muted:#B3AFA2;--line:#2C2C28;--line2:#3A3A34;--gold:#D8C98A;--gold-text:#D8C98A;background:#151613;color:#E9E5D8}
 body.dark-read .site-header{background:#151613;border-color:#2C2C28}
 body.dark-read .brand-name,body.dark-read .main-nav a,body.dark-read .article h1,body.dark-read .article-body h2{color:#EDE9DB}
 body.dark-read a{color:#8FBEA6}
@@ -295,28 +295,28 @@ body.dark-read .article-tools button,body.dark-read .article-tools a.toolbtn{bor
 
 body.dark-read .article-body .pull p{color:#D8C98A}
 body.dark-read .article figcaption,body.dark-read .article-body figcaption,body.dark-read .crumbs,body.dark-read .crumbs a{color:#B3AFA2}
-body.dark-read .site-footer{background:#121310;border-color:#2C2C28}
+body.dark-read .site-footer{background:#151613;border-color:#2C2C28}
 body.dark-read .foot-grid a,body.dark-read .foot-brand p{color:#B3AFA2}
 body.dark-read .news-form input,body.dark-read .search-box input{background:#151613;color:#EDE9DB;border-color:#3A3A34}
 body.dark-read .grade-A{color:#8FBEA6;border-color:#8FBEA6}
 body.dark-read .grade-B{color:#A8B8C4;border-color:#A8B8C4}
 body.dark-read .grade-C{color:#D8C98A;border-color:#D8C98A}
 body.dark-read .grade-D{color:#B3AFA2;border-color:#B3AFA2}
-body.dark-read .to-top{background:#1D1E1B;color:#EDE9DB;border-color:#3A3A34}
+body.dark-read .to-top{background:#151613;color:#EDE9DB;border-color:#3A3A34}
 body.dark-read .news-form button,body.dark-read .search-box button,body.dark-read .resume-bar .resume-go{background:#EDE9DB;color:#151613;border-color:#EDE9DB}
 body.dark-read .brand-seal{background:#EDE9DB;color:#151613}
 body.dark-read .article-tools button[aria-pressed="true"]{color:#D8C98A;border-bottom-color:#D8C98A}
 /* warm paper reading: third reading tone (2.2). Same var mechanism as dark-read;
    classes are mutually exclusive (JS toggles one at a time), so dark-read is untouched. */
-body.warm-paper{--paper:#F5EDDA;--paper2:#EFE5CB;--card:#FCF7E9;--ink:#2E2A1D;--ink2:#453F2E;--muted:#7C7460;--line:#E3D8B8;--line2:#D2C4A0;--gold:#9A7A38;--gold-text:#6E5210;background:#F5EDDA;color:#2E2A1D}
+body.warm-paper{--paper:#F5EDDA;--paper2:#F5EDDA;--card:#F5EDDA;--ink:#2E2A1D;--ink2:#453F2E;--muted:#7C7460;--line:#E3D8B8;--line2:#D2C4A0;--gold:#9A7A38;--gold-text:#6E5210;background:#F5EDDA;color:#2E2A1D}
 body.warm-paper .site-header{background:#F5EDDA;border-color:#E3D8B8}
-body.warm-paper .site-footer{background:#EFE5CB;border-color:#E3D8B8}
+body.warm-paper .site-footer{background:#F5EDDA;border-color:#E3D8B8}
 body.warm-paper .toc{border-color:#D2C4A0}
 
 body.warm-paper .article-body .pull p{color:#6B5A2E}
 body.warm-paper .article-tools button,body.warm-paper .article-tools a.toolbtn{border-color:#D2C4A0}
-body.warm-paper .news-form input,body.warm-paper .search-box input{background:#FCF7E9;border-color:#D2C4A0}
-body.warm-paper .to-top{background:#FCF7E9;border-color:#D2C4A0}
+body.warm-paper .news-form input,body.warm-paper .search-box input{background:#F5EDDA;border-color:#D2C4A0}
+body.warm-paper .to-top{background:#F5EDDA;border-color:#D2C4A0}
 /* cross-era card (2.2): minimal, sits between hero image and TOC */
 .cross-era{border-left:3px solid var(--gold);padding:4px 0 4px 20px;margin:32px 0}
 .cross-era h2{font-family:var(--sans);font-size:14px;letter-spacing:.25em;color:var(--muted);margin:0 0 8px;text-transform:uppercase}
@@ -476,7 +476,7 @@ body.dark-read .ap-mini .apm-play{background:#EDE9DB;color:#151613}
 .cover-strip a:hover{text-decoration:none;color:var(--gold-text)}
 .cover-strip small{display:block;font-family:var(--sans);font-size:14px;color:var(--gold-text);font-weight:700;letter-spacing:.22em;margin-bottom:6px}
 @media(max-width:760px){.cover-hero{grid-template-columns:1fr}.cover-art{order:-1;padding:30px 20px}.cover-art img{max-height:44svh}.cover-text{min-height:0;padding:30px 22px 38px}.cover-text h1{font-size:40px}.cover-slogan{margin-bottom:22px}.cover-strip{grid-template-columns:1fr}.cover-strip a+a{border-left:0;border-top:1px solid var(--line)}}
-body.dark-read .cover-hero{background:#1D1E1B;border-color:#2C2C28}
+body.dark-read .cover-hero{background:#151613;border-color:#2C2C28}
 body.dark-read .cover-strip{background:#151613;border-color:#2C2C28}
 body.dark-read .cover-strip a{color:#EDE9DB}
 body.dark-read .cover-text h1 a{color:#EDE9DB}
