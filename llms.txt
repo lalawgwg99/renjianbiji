@@ -22,6 +22,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [《動物農莊》：牆上的字，是誰在半夜改的](https://slowfolio.app/articles/animal-farm-orwell/): 1945 年出版，首刷 4,500 本幾天售罄；全球銷量各家說法從 1,100 萬到 4,000 萬冊互相矛盾。七誡寫上穀倉牆，又被一筆一筆改掉——這本薄書為什麼 80 年後還在學校與搜尋榜上？
 - [《大亨小傳》：一本在倉庫裡等了十五年的書，和對岸的綠光](https://slowfolio.app/articles/the-great-gatsby/): 1925 年出版賣不完，作者死時第二刷還在倉庫；155,000 本軍中平裝本把他送到對岸。蓋茲比追綠光的故事，書自己又演了一遍。
 - [為什麼台灣還在用繁體字：一條河分岔之後，兩邊各自築堤](https://slowfolio.app/articles/why-taiwan-traditional-characters/): 1935 年，先提出簡化的是中華民國教育部；1956 年河水分岔，台灣把守住的字改名叫正體字。繁體字不是沒被改掉，是被一代一代重新選擇。
 - [《反脆弱》：風吹過瓷瓶、鐵砧與樹苗](https://slowfolio.app/articles/antifragile-taleb/): 2012 年出版，登上紐約時報暢銷榜，累計銷量查不到可靠數字。脆弱的反義詞不是堅強——這個自創詞活了 10 多年，但它的處方哪些站得住，哪些只是格言？
@@ -31,7 +32,6 @@
 - [《漫步華爾街》：一隻黑猩猩的飛鏢，贏了半個世紀](https://slowfolio.app/articles/random-walk-wall-street/): 1973 年出版時，指數基金還不存在；50 週年增訂版繁中封面宣稱全球暢銷超過 200 萬冊。截至 2026 年 6 月底，15 年來 90.5% 的美國大型股主動基金輸給指數——記分板站在誰那邊？
 - [《心態致勝》：一句「你好聰明」，為什麼可能害了孩子](https://slowfolio.app/articles/mindset-dweck/): 2006 年出版，繁中版封面宣稱全球熱銷 180 萬冊（出版社文案，未經稽核）。成長心態進了全世界的教室與公司，但幾十萬人的統合分析說，效果比宣傳小得多——小到什麼程度，還剩下什麼？
 - [埃及金字塔如何建成：麵包、啤酒與一本運石帳](https://slowfolio.app/articles/how-pyramids-built/): 古夫金字塔原高約 146.6 公尺、約 230 萬塊石頭——數字全是估計。真正把石頭送上天的，是一座勞工城、一條尼羅河航線，和一份督工的逐日記錄。
-- [為什麼珍珠奶茶誕生在台灣](https://slowfolio.app/articles/why-bubble-tea-taiwan/): 兩家茶館、一場官司，與一杯被全世界複製的茶
 
 ## 暢銷書深讀（最近 10 本）
 - [《智慧型股票投資人》：巴菲特 19 歲讀的書，為什麼活了 75 年](https://slowfolio.app/articles/intelligent-investor/)
@@ -67,6 +67,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [Animal Farm: Who Edits the Words on the Wall at Night?](https://slowfolio.app/en/articles/animal-farm-orwell/): Published in 1945, its first 4,500 copies sold out in days; global sales claims range from eleven to forty million and contradict one another. Seven commandments go up on the barn wall and are edited word by word — why is this slim book still in schools and search results eighty years on?
 - [The Great Gatsby: The Book That Waited Fifteen Years in a Warehouse](https://slowfolio.app/en/articles/the-great-gatsby/): Published in 1925, it could not sell out; when Fitzgerald died the second printing still sat in a warehouse. Then 155,000 wartime paperbacks carried it across the bay — Gatsby's own story, replayed by his book.
 - [Why Does Taiwan Still Use Traditional Characters? After the River Forked](https://slowfolio.app/en/articles/why-taiwan-traditional-characters/): In 1935 it was the Republic of China's own education ministry that proposed simplification. When the river forked in 1956, Taiwan renamed what it kept 'orthodox characters' — a choice remade every generation.
 - [Antifragile: Wind Over a Vase, an Anvil, and a Sapling](https://slowfolio.app/en/articles/antifragile-taleb/): Published in 2012 and a New York Times bestseller, with no reliable cumulative sales figure to be found. The opposite of fragile is not strong — the coined word has lived for over a decade, but which of its prescriptions hold, and which are only aphorisms?
@@ -76,4 +77,3 @@
 - [A Random Walk Down Wall Street: A Chimpanzee's Darts, Winning for Half a Century](https://slowfolio.app/en/articles/random-walk-wall-street/): Published in 1973, before index funds existed; the Taiwan 50th-anniversary cover claims over two million copies worldwide. Over the fifteen years to June 2026, 90.5 percent of U.S. large-cap active funds trailed the index — whose side is the scoreboard on?
 - [Mindset: Why 'You're So Smart' Can Hurt a Child](https://slowfolio.app/en/articles/mindset-dweck/): Published in 2006; the Taiwan cover claims 1.8 million copies worldwide (publisher copy, unaudited). Growth mindset entered classrooms and companies everywhere, but meta-analyses of hundreds of thousands say the effect is far smaller than advertised — how much smaller, and what remains?
 - [How Were the Egyptian Pyramids Built? Bread, Beer and a Stone Ledger](https://slowfolio.app/en/articles/how-pyramids-built/): Khufu's pyramid rose about 146.6 metres from some 2.3 million blocks — every figure an estimate. What truly lifted the stone was a workers' town, a Nile shipping route, and one inspector's daily log.
-- [Why Was Bubble Tea Invented in Taiwan?](https://slowfolio.app/en/articles/why-bubble-tea-taiwan/): Two teahouses, one lawsuit, and a drink the world learned to copy
