@@ -10,6 +10,7 @@
 - [知識探索中心](https://slowfolio.app/explore/)
 - [關於](https://slowfolio.app/about/)
 - [台灣歷史與原住民族專題](https://slowfolio.app/series/taiwan-history/): 福爾摩沙語、南島語族原鄉、大員1624、1895台灣民主國、霧社事件，14篇照順序讀
+- [經典文學專題](https://slowfolio.app/series/classic-literature/): 奧德賽、源氏物語、神曲、四大名著（水滸傳/三國演義/西遊記/紅樓夢）、唐吉訶德、大亨小傳、小王子、1984、百年孤寂，12篇照年代讀
 - [跟其他聽書讀書站差在哪](https://slowfolio.app/compare/)
 
 ## 六大主題
@@ -54,6 +55,7 @@
 - [All Articles](https://slowfolio.app/en/articles/)
 - [Series](https://slowfolio.app/en/series/)
 - [Taiwan History & Formosan Languages](https://slowfolio.app/en/series/taiwan-history/): Formosan languages, the Austronesian homeland, Tayouan 1624, the 1895 Republic of Formosa, the Wushe Incident — 14 articles in order
+- [Classic Literature](https://slowfolio.app/en/series/classic-literature/): the Odyssey, The Tale of Genji, The Divine Comedy, Water Margin, Romance of the Three Kingdoms, Journey to the West, Dream of the Red Chamber, Don Quixote, The Great Gatsby, The Little Prince, 1984, One Hundred Years of Solitude — 12 articles in order
 - [How SlowFolio differs from book-summary services](https://slowfolio.app/en/compare/)
 
 ## Themes
