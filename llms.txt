@@ -9,6 +9,8 @@
 - [深度專題](https://slowfolio.app/series/)
 - [知識探索中心](https://slowfolio.app/explore/)
 - [關於](https://slowfolio.app/about/)
+- [台灣歷史與原住民族專題](https://slowfolio.app/series/taiwan-history/): 福爾摩沙語、南島語族原鄉、大員1624、1895台灣民主國、霧社事件，14篇照順序讀
+- [跟其他聽書讀書站差在哪](https://slowfolio.app/compare/)
 
 ## 六大主題
 - [歷史與文明](https://slowfolio.app/category/history/)
@@ -51,6 +53,8 @@
 - [Bestseller Deep Reads](https://slowfolio.app/en/books/)
 - [All Articles](https://slowfolio.app/en/articles/)
 - [Series](https://slowfolio.app/en/series/)
+- [Taiwan History & Formosan Languages](https://slowfolio.app/en/series/taiwan-history/): Formosan languages, the Austronesian homeland, Tayouan 1624, the 1895 Republic of Formosa, the Wushe Incident — 14 articles in order
+- [How SlowFolio differs from book-summary services](https://slowfolio.app/en/compare/)
 
 ## Themes
 - [History & Civilization](https://slowfolio.app/en/category/history/)
