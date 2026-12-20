@@ -19,6 +19,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [《大亨小傳》：一本在倉庫裡等了十五年的書，和對岸的綠光](https://slowfolio.app/articles/the-great-gatsby/): 1925 年出版賣不完，作者死時第二刷還在倉庫；155,000 本軍中平裝本把他送到對岸。蓋茲比追綠光的故事，書自己又演了一遍。
 - [為什麼台灣還在用繁體字：一條河分岔之後，兩邊各自築堤](https://slowfolio.app/articles/why-taiwan-traditional-characters/): 1935 年，先提出簡化的是中華民國教育部；1956 年河水分岔，台灣把守住的字改名叫正體字。繁體字不是沒被改掉，是被一代一代重新選擇。
 - [《反脆弱》：風吹過瓷瓶、鐵砧與樹苗](https://slowfolio.app/articles/antifragile-taleb/): 2012 年出版，登上紐約時報暢銷榜，累計銷量查不到可靠數字。脆弱的反義詞不是堅強——這個自創詞活了 10 多年，但它的處方哪些站得住，哪些只是格言？
 - [《恆毅力》：西點野獸營裡，聰明的人先下山嗎](https://slowfolio.app/articles/grit-duckworth/): 2016 年出版，繁中版封面宣稱長踞紐約時報暢銷榜超過 3 年（出版社文案，未經稽核）。恆毅力進了教室與企業，但 66,807 人的統合分析說，它與盡責性幾乎是同一個人——還剩下什麼？
@@ -28,7 +29,6 @@
 - [《心態致勝》：一句「你好聰明」，為什麼可能害了孩子](https://slowfolio.app/articles/mindset-dweck/): 2006 年出版，繁中版封面宣稱全球熱銷 180 萬冊（出版社文案，未經稽核）。成長心態進了全世界的教室與公司，但幾十萬人的統合分析說，效果比宣傳小得多——小到什麼程度，還剩下什麼？
 - [埃及金字塔如何建成：麵包、啤酒與一本運石帳](https://slowfolio.app/articles/how-pyramids-built/): 古夫金字塔原高約 146.6 公尺、約 230 萬塊石頭——數字全是估計。真正把石頭送上天的，是一座勞工城、一條尼羅河航線，和一份督工的逐日記錄。
 - [為什麼珍珠奶茶誕生在台灣](https://slowfolio.app/articles/why-bubble-tea-taiwan/): 兩家茶館、一場官司，與一杯被全世界複製的茶
-- [《真確》：世界比你想的美好，但這句話只對了一半](https://slowfolio.app/articles/factfulness/): 2018 年出版，作者漢斯．羅斯林已在前一年逝世。蓋茲送它給全美畢業生，繁中版封面宣稱暢銷 500 萬冊（出版社文案，未經稽核）。8 年後回頭看：它的地圖對在哪，又漏了什麼？
 
 ## 暢銷書深讀（最近 10 本）
 - [《智慧型股票投資人》：巴菲特 19 歲讀的書，為什麼活了 75 年](https://slowfolio.app/articles/intelligent-investor/)
@@ -61,6 +61,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [The Great Gatsby: The Book That Waited Fifteen Years in a Warehouse](https://slowfolio.app/en/articles/the-great-gatsby/): Published in 1925, it could not sell out; when Fitzgerald died the second printing still sat in a warehouse. Then 155,000 wartime paperbacks carried it across the bay — Gatsby's own story, replayed by his book.
 - [Why Does Taiwan Still Use Traditional Characters? After the River Forked](https://slowfolio.app/en/articles/why-taiwan-traditional-characters/): In 1935 it was the Republic of China's own education ministry that proposed simplification. When the river forked in 1956, Taiwan renamed what it kept 'orthodox characters' — a choice remade every generation.
 - [Antifragile: Wind Over a Vase, an Anvil, and a Sapling](https://slowfolio.app/en/articles/antifragile-taleb/): Published in 2012 and a New York Times bestseller, with no reliable cumulative sales figure to be found. The opposite of fragile is not strong — the coined word has lived for over a decade, but which of its prescriptions hold, and which are only aphorisms?
 - [Grit: At West Point's Beast Barracks, Do the Smart Turn Back First?](https://slowfolio.app/en/articles/grit-duckworth/): Published in 2016; the Taiwan cover claims more than three years on the New York Times bestseller list (publisher copy, unaudited). Grit entered classrooms and companies, but a meta-analysis of 66,807 people says it is nearly the same person as conscientiousness — what remains?
@@ -70,4 +71,3 @@
 - [Mindset: Why 'You're So Smart' Can Hurt a Child](https://slowfolio.app/en/articles/mindset-dweck/): Published in 2006; the Taiwan cover claims 1.8 million copies worldwide (publisher copy, unaudited). Growth mindset entered classrooms and companies everywhere, but meta-analyses of hundreds of thousands say the effect is far smaller than advertised — how much smaller, and what remains?
 - [How Were the Egyptian Pyramids Built? Bread, Beer and a Stone Ledger](https://slowfolio.app/en/articles/how-pyramids-built/): Khufu's pyramid rose about 146.6 metres from some 2.3 million blocks — every figure an estimate. What truly lifted the stone was a workers' town, a Nile shipping route, and one inspector's daily log.
 - [Why Was Bubble Tea Invented in Taiwan?](https://slowfolio.app/en/articles/why-bubble-tea-taiwan/): Two teahouses, one lawsuit, and a drink the world learned to copy
-- [Factfulness: Things Are Better Than You Think — and That Is Only Half True](https://slowfolio.app/en/articles/factfulness/): Published in 2018, a year after Hans Rosling's death. Gates gave it to America's graduates; the Taiwan cover claims 5 million copies (publisher copy, unaudited). Eight years on: where was its map right, and what did it miss?
