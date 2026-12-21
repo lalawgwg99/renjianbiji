@@ -22,6 +22,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [《人類大命運》：河要改道時，誰還握著槳](https://slowfolio.app/articles/homo-deus-harari/): 2015 年希伯來文版、2016 年英文版上市，繁中增訂版 2022 年推出；單冊銷量查不到可靠數字，系列銷出 4,000 萬本是出版社口徑。饑荒、瘟疫、戰爭退場之後，人類為什麼想當神？
 - [為什麼見面要握手：兩位國王的劍都還掛著](https://slowfolio.app/articles/why-we-shake-hands/): 已知最早的握手刻在西元前 9 世紀的亞述石頭上，兩位國王全副武裝。武器說查無文獻，證據說的是承諾；把它變成日常招呼的，是一群拒絕鞠躬的貴格會信徒。
 - [為什麼冬至要吃湯圓：黏在門上的那一顆，寫著誰被算進這個家](https://slowfolio.app/articles/why-winter-solstice-tangyuan/): 2026 年冬至在 12 月 22 日。1717 年的《諸羅縣志》就寫了「團圓而食，謂之添歲」——三百多年來，台灣人先把湯圓分給祖先、門和牛，最後才輪到自己。
 - [《投資最重要的事》：鐘擺擺到端點時，先站穩的人](https://slowfolio.app/articles/most-important-thing-marks/): 2011 年出版，繁中版 2017 年上市，2021 年台灣中文書暢銷總榜第 2 名；累計銷量查不到可靠數字。20 章每章都是「最重要的事」——這本不給公式的投資書，為什麼巴菲特讀了兩遍？
@@ -31,7 +32,6 @@
 - [《反脆弱》：風吹過瓷瓶、鐵砧與樹苗](https://slowfolio.app/articles/antifragile-taleb/): 2012 年出版，登上紐約時報暢銷榜，累計銷量查不到可靠數字。脆弱的反義詞不是堅強——這個自創詞活了 10 多年，但它的處方哪些站得住，哪些只是格言？
 - [《恆毅力》：西點野獸營裡，聰明的人先下山嗎](https://slowfolio.app/articles/grit-duckworth/): 2016 年出版，繁中版封面宣稱長踞紐約時報暢銷榜超過 3 年（出版社文案，未經稽核）。恆毅力進了教室與企業，但 66,807 人的統合分析說，它與盡責性幾乎是同一個人——還剩下什麼？
 - [為什麼要有護照：一本小冊子，如何決定你能不能走](https://slowfolio.app/articles/why-passports-exist/): 附照片的標準護照小冊子，1920 年才在巴黎定型，距今約一百年。它先是國王的保護信，在 19 世紀幾乎消失，戰後被全面恢復，從此決定每個人能去哪裡。
-- [為什麼台灣有這麼多高山：一座還在被擠出來的島](https://slowfolio.app/articles/why-taiwan-so-many-mountains/): 山地占 70%、3,000 公尺以上高峰 268 座起跳，玉山 3,952 公尺。兩塊板塊每年靠近 8.2 公分，山一邊長高、一邊被雨搬走——台灣還沒定型。
 
 ## 暢銷書深讀（最近 10 本）
 - [《心流》：快樂不是休息來的——一個戰火童年長出的專注科學](https://slowfolio.app/articles/flow-csikszentmihalyi/)
@@ -67,6 +67,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [Homo Deus: When the River Changes Course, Who Holds the Oar?](https://slowfolio.app/en/articles/homo-deus-harari/): First published in Hebrew in 2015 and in English in 2016; no reliable sales figure exists for this single volume, and the 40 million copies claimed cover the whole series. After famine, plague and war recede, why do humans want to become gods?
 - [Why Do We Shake Hands? Both Kings Kept Their Swords On](https://slowfolio.app/en/articles/why-we-shake-hands/): The oldest known handshake is carved on 9th-century BC Assyrian stone, both kings in full regalia. The weapon story has no text behind it; the evidence says promise — and Quakers who refused to bow made it an everyday greeting.
 - [Why Taiwan Eats Tangyuan at the Winter Solstice: The Ball on the Door Lists Who Counts as Family](https://slowfolio.app/en/articles/why-winter-solstice-tangyuan/): The 2026 solstice falls on December 22. A 1717 Taiwan gazetteer already recorded families eating rice balls "to gain a year" — for three centuries, ancestors, doors and oxen were served before people.
 - [The Most Important Thing: Standing Still at the Pendulum's Extreme](https://slowfolio.app/en/articles/most-important-thing-marks/): Published in 2011, in Traditional Chinese in 2017, and ranked second on Taiwan's 2021 Chinese-language bestseller list; no reliable cumulative sales figure exists. Twenty chapters, each the most important thing — why did Buffett read this formula-free investing book twice?
@@ -76,4 +77,3 @@
 - [Antifragile: Wind Over a Vase, an Anvil, and a Sapling](https://slowfolio.app/en/articles/antifragile-taleb/): Published in 2012 and a New York Times bestseller, with no reliable cumulative sales figure to be found. The opposite of fragile is not strong — the coined word has lived for over a decade, but which of its prescriptions hold, and which are only aphorisms?
 - [Grit: At West Point's Beast Barracks, Do the Smart Turn Back First?](https://slowfolio.app/en/articles/grit-duckworth/): Published in 2016; the Taiwan cover claims more than three years on the New York Times bestseller list (publisher copy, unaudited). Grit entered classrooms and companies, but a meta-analysis of 66,807 people says it is nearly the same person as conscientiousness — what remains?
 - [Why Do Passports Exist?](https://slowfolio.app/en/articles/why-passports-exist/): The standard photo booklet was fixed in Paris only in 1920, barely a century ago. First a king’s letter of protection, nearly abolished in the nineteenth century, restored after the war — it now decides where each of us may go.
-- [Why Does Taiwan Have So Many High Mountains?](https://slowfolio.app/en/articles/why-taiwan-so-many-mountains/): Mountains cover 70% of the island, with at least 268 peaks above 3,000 metres and Yushan at 3,952. Two plates close by 8.2 centimetres a year; the peaks rise and are washed away at once. Taiwan is still being made.
