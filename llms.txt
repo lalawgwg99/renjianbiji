@@ -22,6 +22,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [為什麼有四季：地球歪著頭走路，冬天反而離太陽最近](https://slowfolio.app/articles/why-we-have-seasons/): 2026 年冬至在 12 月 22 日清晨 4 點 50 分，台北白天只有約 10 小時 35 分。但 1 月地球離太陽最近、7 月最遠——四季不是距離，是 23.5 度的傾斜，讓同一道陽光直著來是夏天、斜著來是冬天。
 - [為什麼聖誕節要放聖誕樹：一件舞台道具，如何走進全世界的客廳](https://slowfolio.app/articles/why-christmas-tree/): 1605 年史特拉斯堡客廳裡的冷杉掛著紙玫瑰、蘋果和聖餅，還沒有蠟燭。這棵樹先是中世紀宗教劇的道具，後來被 1848 年一張溫莎城堡版畫推向世界——編輯擦掉親王的鬍子，它就成了你家的樹。
 - [《挪威的森林》：岔路口的人，終於開口說話](https://slowfolio.app/articles/norwegian-wood-murakami/): 1987 年日本出版，台灣繁中版 1997 年上市、出版社宣稱在台賣出 70 萬冊，2026 年還在高中生最愛十大好書榜上。渡邊夾在直子的森林與綠的街道之間——這本愛情小說為什麼陪了好幾代人？
 - [《人類大命運》：河要改道時，誰還握著槳](https://slowfolio.app/articles/homo-deus-harari/): 2015 年希伯來文版、2016 年英文版上市，繁中增訂版 2022 年推出；單冊銷量查不到可靠數字，系列銷出 4,000 萬本是出版社口徑。饑荒、瘟疫、戰爭退場之後，人類為什麼想當神？
@@ -31,7 +32,6 @@
 - [《動物農莊》：牆上的字，是誰在半夜改的](https://slowfolio.app/articles/animal-farm-orwell/): 1945 年出版，首刷 4,500 本幾天售罄；全球銷量各家說法從 1,100 萬到 4,000 萬冊互相矛盾。七誡寫上穀倉牆，又被一筆一筆改掉——這本薄書為什麼 80 年後還在學校與搜尋榜上？
 - [《大亨小傳》：一本在倉庫裡等了十五年的書，和對岸的綠光](https://slowfolio.app/articles/the-great-gatsby/): 1925 年出版賣不完，作者死時第二刷還在倉庫；155,000 本軍中平裝本把他送到對岸。蓋茲比追綠光的故事，書自己又演了一遍。
 - [為什麼台灣還在用繁體字：一條河分岔之後，兩邊各自築堤](https://slowfolio.app/articles/why-taiwan-traditional-characters/): 1935 年，先提出簡化的是中華民國教育部；1956 年河水分岔，台灣把守住的字改名叫正體字。繁體字不是沒被改掉，是被一代一代重新選擇。
-- [《反脆弱》：風吹過瓷瓶、鐵砧與樹苗](https://slowfolio.app/articles/antifragile-taleb/): 2012 年出版，登上紐約時報暢銷榜，累計銷量查不到可靠數字。脆弱的反義詞不是堅強——這個自創詞活了 10 多年，但它的處方哪些站得住，哪些只是格言？
 
 ## 暢銷書深讀（最近 10 本）
 - [《晶片戰爭》：出版 3 天後，戰爭真的開始了](https://slowfolio.app/articles/chip-war/)
@@ -67,6 +67,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [Why Do We Have Seasons? Earth Walks Tilted, and Winter Is Closest to the Sun](https://slowfolio.app/en/articles/why-we-have-seasons/): The 2026 winter solstice fell at 4:50 a.m. on December 22, giving Taipei a day of about 10 hours 35 minutes. Yet Earth is nearest the Sun in January and farthest in July — seasons are not distance but a 23.5-degree tilt: the same sunlight, straight on, is summer; slanted, winter.
 - [Why Do We Put Up a Christmas Tree? A Stage Prop That Walked Into the World's Parlours](https://slowfolio.app/en/articles/why-christmas-tree/): The fir in a Strasbourg parlour in 1605 carried paper roses, apples and wafers — no candles yet. First a medieval play prop, the tree was pushed worldwide by an 1848 Windsor engraving; an editor erased the prince's moustache, and it became your family's tree.
 - [Norwegian Wood: The Man at the Fork Finally Speaks](https://slowfolio.app/en/articles/norwegian-wood-murakami/): Published in Japan in 1987, in Traditional Chinese in 1997 with a claimed 700,000 copies sold in Taiwan, and still on high school students' favourite-books list in 2026. Watanabe stands between Naoko's forest and Midori's street — why has this love story accompanied several generations?
 - [Homo Deus: When the River Changes Course, Who Holds the Oar?](https://slowfolio.app/en/articles/homo-deus-harari/): First published in Hebrew in 2015 and in English in 2016; no reliable sales figure exists for this single volume, and the 40 million copies claimed cover the whole series. After famine, plague and war recede, why do humans want to become gods?
@@ -76,4 +77,3 @@
 - [Animal Farm: Who Edits the Words on the Wall at Night?](https://slowfolio.app/en/articles/animal-farm-orwell/): Published in 1945, its first 4,500 copies sold out in days; global sales claims range from eleven to forty million and contradict one another. Seven commandments go up on the barn wall and are edited word by word — why is this slim book still in schools and search results eighty years on?
 - [The Great Gatsby: The Book That Waited Fifteen Years in a Warehouse](https://slowfolio.app/en/articles/the-great-gatsby/): Published in 1925, it could not sell out; when Fitzgerald died the second printing still sat in a warehouse. Then 155,000 wartime paperbacks carried it across the bay — Gatsby's own story, replayed by his book.
 - [Why Does Taiwan Still Use Traditional Characters? After the River Forked](https://slowfolio.app/en/articles/why-taiwan-traditional-characters/): In 1935 it was the Republic of China's own education ministry that proposed simplification. When the river forked in 1956, Taiwan renamed what it kept 'orthodox characters' — a choice remade every generation.
-- [Antifragile: Wind Over a Vase, an Anvil, and a Sapling](https://slowfolio.app/en/articles/antifragile-taleb/): Published in 2012 and a New York Times bestseller, with no reliable cumulative sales figure to be found. The opposite of fragile is not strong — the coined word has lived for over a decade, but which of its prescriptions hold, and which are only aphorisms?
