@@ -22,6 +22,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [《祕密》：磁鐵吸得來迴紋針，吸得來人生嗎](https://slowfolio.app/articles/the-secret-byrne/): 2006 年影片與書席捲全球、歐普拉背書、封面宣稱暢銷 3,500 萬冊，朗達．拜恩說思想像磁鐵。二十年後繁中增訂版上市，這塊磁鐵到底有幾分真、幾分傷人？
 - [《國家為什麼會失敗》：水閘的鑰匙，握在誰手上](https://slowfolio.app/articles/why-nations-fail/): 2012 年出版、作者 2024 年獲諾貝爾經濟學獎，艾塞默魯與羅賓森說國家貧富不在地理與文化，而在制度。鑰匙分給多少人，田就往哪裡長——東亞與中國的反例，又該怎麼算？
 - [為什麼台灣還在用民國年：一棟房子，兩個門牌](https://slowfolio.app/articles/why-taiwan-roc-calendar/): 2026 年也是民國 115 年。這道 1912 年的電令，把年份從皇帝手裡拿回來，掛在共和國的生日上——搬過家、差點讓電腦當機，門牌一直沒拆。
 - [聖誕老人為什麼穿紅色：不是可口可樂發明的，是全世界慢慢挑的](https://slowfolio.app/articles/why-santa-wears-red/): 1902 年的雜誌封面上，他已經紅衣白毛邊。可口可樂買下的不是裁縫，是 30 年的廣告版面——一件制服如何被一個世紀縫出來。
@@ -31,10 +32,8 @@
 - [為什麼聖誕節要放聖誕樹：一件舞台道具，如何走進全世界的客廳](https://slowfolio.app/articles/why-christmas-tree/): 1605 年史特拉斯堡客廳裡的冷杉掛著紙玫瑰、蘋果和聖餅，還沒有蠟燭。這棵樹先是中世紀宗教劇的道具，後來被 1848 年一張溫莎城堡版畫推向世界——編輯擦掉親王的鬍子，它就成了你家的樹。
 - [《挪威的森林》：岔路口的人，終於開口說話](https://slowfolio.app/articles/norwegian-wood-murakami/): 1987 年日本出版，台灣繁中版 1997 年上市、出版社宣稱在台賣出 70 萬冊，2026 年還在高中生最愛十大好書榜上。渡邊夾在直子的森林與綠的街道之間——這本愛情小說為什麼陪了好幾代人？
 - [《人類大命運》：河要改道時，誰還握著槳](https://slowfolio.app/articles/homo-deus-harari/): 2015 年希伯來文版、2016 年英文版上市，繁中增訂版 2022 年推出；單冊銷量查不到可靠數字，系列銷出 4,000 萬本是出版社口徑。饑荒、瘟疫、戰爭退場之後，人類為什麼想當神？
-- [為什麼見面要握手：兩位國王的劍都還掛著](https://slowfolio.app/articles/why-we-shake-hands/): 已知最早的握手刻在西元前 9 世紀的亞述石頭上，兩位國王全副武裝。武器說查無文獻，證據說的是承諾；把它變成日常招呼的，是一群拒絕鞠躬的貴格會信徒。
 
 ## 暢銷書深讀（最近 10 本）
-- [《漫步華爾街》：一隻黑猩猩的飛鏢，贏了半個世紀](https://slowfolio.app/articles/random-walk-wall-street/)
 - [《恆毅力》：西點野獸營裡，聰明的人先下山嗎](https://slowfolio.app/articles/grit-duckworth/)
 - [《反脆弱》：風吹過瓷瓶、鐵砧與樹苗](https://slowfolio.app/articles/antifragile-taleb/)
 - [《動物農莊》：牆上的字，是誰在半夜改的](https://slowfolio.app/articles/animal-farm-orwell/)
@@ -44,6 +43,7 @@
 - [《午夜圖書館》：後悔之書，為什麼會變薄](https://slowfolio.app/articles/midnight-library-haig/)
 - [《為什麼我們這樣生活，那樣工作？》：環線上的列車，換得掉嗎](https://slowfolio.app/articles/power-of-habit-duhigg/)
 - [《國家為什麼會失敗》：水閘的鑰匙，握在誰手上](https://slowfolio.app/articles/why-nations-fail/)
+- [《祕密》：磁鐵吸得來迴紋針，吸得來人生嗎](https://slowfolio.app/articles/the-secret-byrne/)
 
 # SlowFolio (English)
 
@@ -67,6 +67,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [The Secret: A Magnet Attracts Paper Clips — Can It Attract a Life?](https://slowfolio.app/en/articles/the-secret-byrne/): The 2006 film and book swept the world on Oprah endorsement, its cover claiming 35 million copies, Rhonda Byrne teaching that thoughts work like a magnet. Twenty years on, how much of that magnet is true, and how much can wound?
 - [Why Nations Fail: Who Holds the Key to the Sluice?](https://slowfolio.app/en/articles/why-nations-fail/): Published in 2012, its authors Nobel laureates by 2024, Acemoglu and Robinson argue that national wealth turns not on geography or culture but on institutions. How widely the key is shared decides how the field grows — and what of the East Asian and Chinese counterexamples?
 - [Why Taiwan Still Counts Minguo Years: One House, Two Number Plates](https://slowfolio.app/en/articles/why-taiwan-roc-calendar/): 2026 is also Minguo 115. A telegram in 1912 took the counting of years away from the emperor and hung it on the republic's birthday — the house moved, nearly crashed the computers, and kept its plate.
 - [Why Santa Claus Wears Red: Not Coca-Cola's Invention, but a Century of Choosing](https://slowfolio.app/en/articles/why-santa-wears-red/): On a magazine cover from 1902 he already wears red with white fur. Coca-Cola bought not a tailor but thirty years of advertising space — how one uniform was sewn by a century.
@@ -76,4 +77,3 @@
 - [Why Do We Put Up a Christmas Tree? A Stage Prop That Walked Into the World's Parlours](https://slowfolio.app/en/articles/why-christmas-tree/): The fir in a Strasbourg parlour in 1605 carried paper roses, apples and wafers — no candles yet. First a medieval play prop, the tree was pushed worldwide by an 1848 Windsor engraving; an editor erased the prince's moustache, and it became your family's tree.
 - [Norwegian Wood: The Man at the Fork Finally Speaks](https://slowfolio.app/en/articles/norwegian-wood-murakami/): Published in Japan in 1987, in Traditional Chinese in 1997 with a claimed 700,000 copies sold in Taiwan, and still on high school students' favourite-books list in 2026. Watanabe stands between Naoko's forest and Midori's street — why has this love story accompanied several generations?
 - [Homo Deus: When the River Changes Course, Who Holds the Oar?](https://slowfolio.app/en/articles/homo-deus-harari/): First published in Hebrew in 2015 and in English in 2016; no reliable sales figure exists for this single volume, and the 40 million copies claimed cover the whole series. After famine, plague and war recede, why do humans want to become gods?
-- [Why Do We Shake Hands? Both Kings Kept Their Swords On](https://slowfolio.app/en/articles/why-we-shake-hands/): The oldest known handshake is carved on 9th-century BC Assyrian stone, both kings in full regalia. The weapon story has no text behind it; the evidence says promise — and Quakers who refused to bow made it an everyday greeting.
