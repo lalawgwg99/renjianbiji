@@ -22,6 +22,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [《思考致富》：一張每天朗讀兩次的紙條，賣了九十年](https://slowfolio.app/articles/think-and-grow-rich-hill/): 1937 年大蕭條裡出版，封面宣稱全球暢銷 6,000 萬冊，拿破崙．希爾說他訪談了 500 多位成功者。但卡內基的委託查無紀錄——這張紙條，到底是方法，還是魔術？
 - [為什麼台灣有這麼多廟：每 1,879 人一間的島](https://slowfolio.app/articles/why-taiwan-so-many-temples/): 登記寺廟 12,397 間，主祀第一名不是媽祖而是王爺——廟的密度，是移民與風險的密度
 - [為什麼聖誕節要掛襪子：一隻空襪子，等了一整夜](https://slowfolio.app/articles/why-christmas-stockings/): 傳說裡它不在場，荷蘭人用的是鞋子——是紐約和一首詩，把它掛上全世界的壁爐邊
 - [《祕密》：磁鐵吸得來迴紋針，吸得來人生嗎](https://slowfolio.app/articles/the-secret-byrne/): 2006 年影片與書席捲全球、歐普拉背書、封面宣稱暢銷 3,500 萬冊，朗達．拜恩說思想像磁鐵。二十年後繁中增訂版上市，這塊磁鐵到底有幾分真、幾分傷人？
@@ -31,10 +32,8 @@
 - [《為什麼我們這樣生活，那樣工作？》：環線上的列車，換得掉嗎](https://slowfolio.app/articles/power-of-habit-duhigg/): 2012 年美國出版、繁中版同年上市，杜希格把習慣拆成暗示、慣常行為、獎賞三站。舊軌道拆不掉，但列車換得掉——這套說法十多年後，還剩多少站得住？
 - [《午夜圖書館》：後悔之書，為什麼會變薄](https://slowfolio.app/articles/midnight-library-haig/): 2020 年英國出版、出版社宣稱全球銷出逾 600 萬冊，繁中版 2021 年上市。諾拉在生死之間的圖書館裡，一本一本試她沒活過的人生——借來的書再好看，為什麼都不是她的？
 - [為什麼有四季：地球歪著頭走路，冬天反而離太陽最近](https://slowfolio.app/articles/why-we-have-seasons/): 2026 年冬至在 12 月 22 日清晨 4 點 50 分，台北白天只有約 10 小時 35 分。但 1 月地球離太陽最近、7 月最遠——四季不是距離，是 23.5 度的傾斜，讓同一道陽光直著來是夏天、斜著來是冬天。
-- [為什麼聖誕節要放聖誕樹：一件舞台道具，如何走進全世界的客廳](https://slowfolio.app/articles/why-christmas-tree/): 1605 年史特拉斯堡客廳裡的冷杉掛著紙玫瑰、蘋果和聖餅，還沒有蠟燭。這棵樹先是中世紀宗教劇的道具，後來被 1848 年一張溫莎城堡版畫推向世界——編輯擦掉親王的鬍子，它就成了你家的樹。
 
 ## 暢銷書深讀（最近 10 本）
-- [《恆毅力》：西點野獸營裡，聰明的人先下山嗎](https://slowfolio.app/articles/grit-duckworth/)
 - [《反脆弱》：風吹過瓷瓶、鐵砧與樹苗](https://slowfolio.app/articles/antifragile-taleb/)
 - [《動物農莊》：牆上的字，是誰在半夜改的](https://slowfolio.app/articles/animal-farm-orwell/)
 - [《投資最重要的事》：鐘擺擺到端點時，先站穩的人](https://slowfolio.app/articles/most-important-thing-marks/)
@@ -44,6 +43,7 @@
 - [《為什麼我們這樣生活，那樣工作？》：環線上的列車，換得掉嗎](https://slowfolio.app/articles/power-of-habit-duhigg/)
 - [《國家為什麼會失敗》：水閘的鑰匙，握在誰手上](https://slowfolio.app/articles/why-nations-fail/)
 - [《祕密》：磁鐵吸得來迴紋針，吸得來人生嗎](https://slowfolio.app/articles/the-secret-byrne/)
+- [《思考致富》：一張每天朗讀兩次的紙條，賣了九十年](https://slowfolio.app/articles/think-and-grow-rich-hill/)
 
 # SlowFolio (English)
 
@@ -67,6 +67,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [Think and Grow Rich: The Slip of Paper Read Aloud Twice a Day, Still Selling After Ninety Years](https://slowfolio.app/en/articles/think-and-grow-rich-hill/): Published in the Depression in 1937, its cover claims 60 million copies, and Napoleon Hill said he had interviewed more than 500 successful people. But the Carnegie commission left no record — is the slip a method, or a magic trick?
 - [Why Does Taiwan Have So Many Temples? One for Every 1,879 People](https://slowfolio.app/en/articles/why-taiwan-so-many-temples/): 12,397 registered temples, and the top deity is not Mazu but Wangye — temple density is the density of migration and risk
 - [Why Do We Hang Christmas Stockings? An Empty Stocking, Waiting All Night](https://slowfolio.app/en/articles/why-christmas-stockings/): Absent from the legend, a shoe in the Netherlands — New York and a poem hung it by the world's fireplaces
 - [The Secret: A Magnet Attracts Paper Clips — Can It Attract a Life?](https://slowfolio.app/en/articles/the-secret-byrne/): The 2006 film and book swept the world on Oprah endorsement, its cover claiming 35 million copies, Rhonda Byrne teaching that thoughts work like a magnet. Twenty years on, how much of that magnet is true, and how much can wound?
@@ -76,4 +77,3 @@
 - [The Power of Habit: Can the Train on the Loop Line Be Swapped?](https://slowfolio.app/en/articles/power-of-habit-duhigg/): Published in the United States in 2012, with the Traditional Chinese edition the same year, Duhigg breaks habit into cue, routine and reward. The tracks cannot be torn up, but the train can be changed — how much of that claim still stands a decade on?
 - [The Midnight Library: Why the Book of Regrets Grows Thinner](https://slowfolio.app/en/articles/midnight-library-haig/): Published in Britain in 2020, with publisher-claimed sales over six million copies, and in Traditional Chinese in 2021. In a library between life and death, Nora tries the lives she never lived, one book at a time — why is none of the borrowed books hers?
 - [Why Do We Have Seasons? Earth Walks Tilted, and Winter Is Closest to the Sun](https://slowfolio.app/en/articles/why-we-have-seasons/): The 2026 winter solstice fell at 4:50 a.m. on December 22, giving Taipei a day of about 10 hours 35 minutes. Yet Earth is nearest the Sun in January and farthest in July — seasons are not distance but a 23.5-degree tilt: the same sunlight, straight on, is summer; slanted, winter.
-- [Why Do We Put Up a Christmas Tree? A Stage Prop That Walked Into the World's Parlours](https://slowfolio.app/en/articles/why-christmas-tree/): The fir in a Strasbourg parlour in 1605 carried paper roses, apples and wafers — no candles yet. First a medieval play prop, the tree was pushed worldwide by an 1848 Windsor engraving; an editor erased the prince's moustache, and it became your family's tree.
