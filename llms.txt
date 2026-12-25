@@ -22,6 +22,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [為什麼 12 月 26 日叫 Boxing Day：一個盒子，裝著一整年的欠條](https://slowfolio.app/articles/why-boxing-day/): 跟拳擊無關：教堂的施捨箱、郵差的賞金、僕人的剩菜，三個盒子爭一個名字
 - [為什麼台灣 12 月 25 日放假：一個格子，住了憲法與聖誕節](https://slowfolio.app/articles/why-taiwan-december-25-holiday/): 行憲紀念日消失了 24 年又回來，行事曆上同一格，兩家人還在商量怎麼住
 - [《人間失格》：小丑面具戴了一輩子，最後是別人替他摘下](https://slowfolio.app/articles/no-longer-human-dazai/): 1948 年連載還沒登完，太宰治已經不在了。大庭葉藏自判「失去做人的資格」，酒吧媽媽桑卻說他是神一樣的好孩子——哪一個判決，才是這本書？
 - [《思考致富》：一張每天朗讀兩次的紙條，賣了九十年](https://slowfolio.app/articles/think-and-grow-rich-hill/): 1937 年大蕭條裡出版，封面宣稱全球暢銷 6,000 萬冊，拿破崙．希爾說他訪談了 500 多位成功者。但卡內基的委託查無紀錄——這張紙條，到底是方法，還是魔術？
@@ -31,7 +32,6 @@
 - [《國家為什麼會失敗》：水閘的鑰匙，握在誰手上](https://slowfolio.app/articles/why-nations-fail/): 2012 年出版、作者 2024 年獲諾貝爾經濟學獎，艾塞默魯與羅賓森說國家貧富不在地理與文化，而在制度。鑰匙分給多少人，田就往哪裡長——東亞與中國的反例，又該怎麼算？
 - [為什麼台灣還在用民國年：一棟房子，兩個門牌](https://slowfolio.app/articles/why-taiwan-roc-calendar/): 2026 年也是民國 115 年。這道 1912 年的電令，把年份從皇帝手裡拿回來，掛在共和國的生日上——搬過家、差點讓電腦當機，門牌一直沒拆。
 - [聖誕老人為什麼穿紅色：不是可口可樂發明的，是全世界慢慢挑的](https://slowfolio.app/articles/why-santa-wears-red/): 1902 年的雜誌封面上，他已經紅衣白毛邊。可口可樂買下的不是裁縫，是 30 年的廣告版面——一件制服如何被一個世紀縫出來。
-- [《為什麼我們這樣生活，那樣工作？》：環線上的列車，換得掉嗎](https://slowfolio.app/articles/power-of-habit-duhigg/): 2012 年美國出版、繁中版同年上市，杜希格把習慣拆成暗示、慣常行為、獎賞三站。舊軌道拆不掉，但列車換得掉——這套說法十多年後，還剩多少站得住？
 
 ## 暢銷書深讀（最近 10 本）
 - [《動物農莊》：牆上的字，是誰在半夜改的](https://slowfolio.app/articles/animal-farm-orwell/)
@@ -67,6 +67,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [Why 26 December Is Called Boxing Day: A Box Holding a Year's IOU](https://slowfolio.app/en/articles/why-boxing-day/): Nothing to do with boxing: the church alms box, the postman's tip and the servant's leftovers compete for one name
 - [Why Taiwan Has 25 December Off: One Square, Shared by a Constitution and Christmas](https://slowfolio.app/en/articles/why-taiwan-december-25-holiday/): Constitution Day vanished for twenty-four years and came back; the same calendar square still houses two households
 - [No Longer Human: A Clown Mask Worn for a Lifetime, Removed at Last by Someone Else](https://slowfolio.app/en/articles/no-longer-human-dazai/): The serial had not finished running in 1948 when Dazai Osamu died. Ōba Yōzō judges himself disqualified as a human being; the bar madam calls him an angel of a boy. Which verdict is the book?
 - [Think and Grow Rich: The Slip of Paper Read Aloud Twice a Day, Still Selling After Ninety Years](https://slowfolio.app/en/articles/think-and-grow-rich-hill/): Published in the Depression in 1937, its cover claims 60 million copies, and Napoleon Hill said he had interviewed more than 500 successful people. But the Carnegie commission left no record — is the slip a method, or a magic trick?
@@ -76,4 +77,3 @@
 - [Why Nations Fail: Who Holds the Key to the Sluice?](https://slowfolio.app/en/articles/why-nations-fail/): Published in 2012, its authors Nobel laureates by 2024, Acemoglu and Robinson argue that national wealth turns not on geography or culture but on institutions. How widely the key is shared decides how the field grows — and what of the East Asian and Chinese counterexamples?
 - [Why Taiwan Still Counts Minguo Years: One House, Two Number Plates](https://slowfolio.app/en/articles/why-taiwan-roc-calendar/): 2026 is also Minguo 115. A telegram in 1912 took the counting of years away from the emperor and hung it on the republic's birthday — the house moved, nearly crashed the computers, and kept its plate.
 - [Why Santa Claus Wears Red: Not Coca-Cola's Invention, but a Century of Choosing](https://slowfolio.app/en/articles/why-santa-wears-red/): On a magazine cover from 1902 he already wears red with white fur. Coca-Cola bought not a tailor but thirty years of advertising space — how one uniform was sewn by a century.
-- [The Power of Habit: Can the Train on the Loop Line Be Swapped?](https://slowfolio.app/en/articles/power-of-habit-duhigg/): Published in the United States in 2012, with the Traditional Chinese edition the same year, Duhigg breaks habit into cue, routine and reward. The tracks cannot be torn up, but the train can be changed — how much of that claim still stands a decade on?
