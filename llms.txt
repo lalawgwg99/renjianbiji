@@ -22,6 +22,8 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [為什麼天空是藍色的：空氣是一面只攔藍光的篩子](https://slowfolio.app/articles/why-sky-is-blue/): 孩子 5 秒鐘問完的問題，物理學花了 400 年。藍不是天空的顏色，是陽光被空氣篩過、再被眼睛讀出來的顏色；換到火星，夕陽反而是藍的。
+- [為什麼 1 月 1 日是新年：一扇人造的門，兩張臉的門神](https://slowfolio.app/articles/why-january-1-new-year/): 冬至過了，春天還遠，1 月 1 日在天文上什麼都不是。它是羅馬執政官的上班日，被凱撒保留、被教宗裝回去，最後被全世界拿來倒數。
 - [《情緒勒索》：被線牽著的人，第一次看見線](https://slowfolio.app/articles/emotional-blackmail-chou/): 2017 年農曆新年前出版，1 個月賣破 10,000 冊，累計逾 250,000 冊。周慕姿給台灣人一個詞，命名那些「都是為你好」背後的操控——剪刀，又該怎麼用才不傷人？
 - [《21世紀的21堂課》：風暴裡的氣象站，指南針指向自己的心](https://slowfolio.app/articles/21-lessons-harari/): 2018 年出版，第 1 年賣出約 400 萬冊。哈拉瑞談完演算法、國族與假新聞，最後一課卻是冥想——這本書到底是導師的羅盤，還是推銷員的糖衣？
 - [為什麼 12 月 26 日叫 Boxing Day：一個盒子，裝著一整年的欠條](https://slowfolio.app/articles/why-boxing-day/): 跟拳擊無關：教堂的施捨箱、郵差的賞金、僕人的剩菜，三個盒子爭一個名字
@@ -30,8 +32,6 @@
 - [《思考致富》：一張每天朗讀兩次的紙條，賣了九十年](https://slowfolio.app/articles/think-and-grow-rich-hill/): 1937 年大蕭條裡出版，封面宣稱全球暢銷 6,000 萬冊，拿破崙．希爾說他訪談了 500 多位成功者。但卡內基的委託查無紀錄——這張紙條，到底是方法，還是魔術？
 - [為什麼台灣有這麼多廟：每 1,879 人一間的島](https://slowfolio.app/articles/why-taiwan-so-many-temples/): 登記寺廟 12,397 間，主祀第一名不是媽祖而是王爺——廟的密度，是移民與風險的密度
 - [為什麼聖誕節要掛襪子：一隻空襪子，等了一整夜](https://slowfolio.app/articles/why-christmas-stockings/): 傳說裡它不在場，荷蘭人用的是鞋子——是紐約和一首詩，把它掛上全世界的壁爐邊
-- [《祕密》：磁鐵吸得來迴紋針，吸得來人生嗎](https://slowfolio.app/articles/the-secret-byrne/): 2006 年影片與書席捲全球、歐普拉背書、封面宣稱暢銷 3,500 萬冊，朗達．拜恩說思想像磁鐵。二十年後繁中增訂版上市，這塊磁鐵到底有幾分真、幾分傷人？
-- [《國家為什麼會失敗》：水閘的鑰匙，握在誰手上](https://slowfolio.app/articles/why-nations-fail/): 2012 年出版、作者 2024 年獲諾貝爾經濟學獎，艾塞默魯與羅賓森說國家貧富不在地理與文化，而在制度。鑰匙分給多少人，田就往哪裡長——東亞與中國的反例，又該怎麼算？
 
 ## 暢銷書深讀（最近 10 本）
 - [《人類大命運》：河要改道時，誰還握著槳](https://slowfolio.app/articles/homo-deus-harari/)
@@ -67,6 +67,8 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [Why the Sky Is Blue: The Air Is a Sieve That Catches Blue Light](https://slowfolio.app/en/articles/why-sky-is-blue/): A child asks it in five seconds; physics needed four hundred years. Blue is not the sky’s colour but sunlight sieved by air and read by eyes — and on Mars, the sunset is blue instead.
+- [Why 1 January Is New Year’s Day: A Man-Made Door and Its Two-Faced God](https://slowfolio.app/en/articles/why-january-1-new-year/): The solstice has passed, spring is far away, and astronomically 1 January is nothing at all. It was a Roman consul’s first day at work, kept by Caesar, restored by a pope, and finally adopted by the whole world for its countdown.
 - [Emotional Blackmail: The Person Pulled by Strings Sees Them for the First Time](https://slowfolio.app/en/articles/emotional-blackmail-chou/): Published just before Lunar New Year 2017, selling over 10,000 copies in a month and more than 250,000 since, Chou Mu-Tzu gave Taiwan a word for the control hiding inside "it is all for your own good". How should the scissors be used without wounding?
 - [21 Lessons for the 21st Century: A Weather Station in the Storm, Its Compass Pointing at Your Own Mind](https://slowfolio.app/en/articles/21-lessons-harari/): Published in 2018 and selling some four million copies in its first year, Harari ends his tour of algorithms, nationalism and fake news with a lesson on meditation. Teacher's compass, or salesman's sugar coating?
 - [Why 26 December Is Called Boxing Day: A Box Holding a Year's IOU](https://slowfolio.app/en/articles/why-boxing-day/): Nothing to do with boxing: the church alms box, the postman's tip and the servant's leftovers compete for one name
@@ -75,5 +77,3 @@
 - [Think and Grow Rich: The Slip of Paper Read Aloud Twice a Day, Still Selling After Ninety Years](https://slowfolio.app/en/articles/think-and-grow-rich-hill/): Published in the Depression in 1937, its cover claims 60 million copies, and Napoleon Hill said he had interviewed more than 500 successful people. But the Carnegie commission left no record — is the slip a method, or a magic trick?
 - [Why Does Taiwan Have So Many Temples? One for Every 1,879 People](https://slowfolio.app/en/articles/why-taiwan-so-many-temples/): 12,397 registered temples, and the top deity is not Mazu but Wangye — temple density is the density of migration and risk
 - [Why Do We Hang Christmas Stockings? An Empty Stocking, Waiting All Night](https://slowfolio.app/en/articles/why-christmas-stockings/): Absent from the legend, a shoe in the Netherlands — New York and a poem hung it by the world's fireplaces
-- [The Secret: A Magnet Attracts Paper Clips — Can It Attract a Life?](https://slowfolio.app/en/articles/the-secret-byrne/): The 2006 film and book swept the world on Oprah endorsement, its cover claiming 35 million copies, Rhonda Byrne teaching that thoughts work like a magnet. Twenty years on, how much of that magnet is true, and how much can wound?
-- [Why Nations Fail: Who Holds the Key to the Sluice?](https://slowfolio.app/en/articles/why-nations-fail/): Published in 2012, its authors Nobel laureates by 2024, Acemoglu and Robinson argue that national wealth turns not on geography or culture but on institutions. How widely the key is shared decides how the field grows — and what of the East Asian and Chinese counterexamples?
