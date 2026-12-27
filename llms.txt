@@ -22,6 +22,8 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [為什麼要訂新年新希望：一張欠了 4,000 年的欠條](https://slowfolio.app/articles/why-new-years-resolutions/): 巴比倫人承諾還農具，羅馬人還債掃除，1671 年一位蘇格蘭寡婦把「決心」寫進日記。研究說接近型目標成功率 58.9%、迴避型只有 47.1%——欠條怎麼寫，決定它會不會跳票。
+- [為什麼跨年要看台北 101 煙火：一棟大樓，點了 20 多年的蠟燭](https://slowfolio.app/articles/taipei-101-new-year-fireworks/): 2003 年它還沒完工就先學會倒數，2004 年只燒 35 秒，後來燒到 30,000 發、6,000 萬元，又被空氣逼回 16,000 發。台灣人每年仰頭看的，到底是煙火，還是一次全島點名？
 - [《隨機騙局》：空椅子的墓園裡，站著一個幸運兒](https://slowfolio.app/articles/fooled-by-randomness-taleb/): 2001 年網路泡沫破裂後出版，《不確定》三部曲的第一部。累計銷量查不到可靠數字，但它問的問題至今刺人：你以為是本事的那件事，有多少只是運氣？
 - [《82年生的金智英》：借別人的嘴，才說得出自己的話](https://slowfolio.app/articles/kim-ji-young-1982/): 2016 年出版，2 年賣破 100 萬冊，文學界不看好、讀者卻替它出聲。一個只能變成母親與學姊才說得出真話的女人，為什麼讓韓國吵了快 10 年？
 - [為什麼天空是藍色的：空氣是一面只攔藍光的篩子](https://slowfolio.app/articles/why-sky-is-blue/): 孩子 5 秒鐘問完的問題，物理學花了 400 年。藍不是天空的顏色，是陽光被空氣篩過、再被眼睛讀出來的顏色；換到火星，夕陽反而是藍的。
@@ -30,8 +32,6 @@
 - [《21世紀的21堂課》：風暴裡的氣象站，指南針指向自己的心](https://slowfolio.app/articles/21-lessons-harari/): 2018 年出版，第 1 年賣出約 400 萬冊。哈拉瑞談完演算法、國族與假新聞，最後一課卻是冥想——這本書到底是導師的羅盤，還是推銷員的糖衣？
 - [為什麼 12 月 26 日叫 Boxing Day：一個盒子，裝著一整年的欠條](https://slowfolio.app/articles/why-boxing-day/): 跟拳擊無關：教堂的施捨箱、郵差的賞金、僕人的剩菜，三個盒子爭一個名字
 - [為什麼台灣 12 月 25 日放假：一個格子，住了憲法與聖誕節](https://slowfolio.app/articles/why-taiwan-december-25-holiday/): 行憲紀念日消失了 24 年又回來，行事曆上同一格，兩家人還在商量怎麼住
-- [《人間失格》：小丑面具戴了一輩子，最後是別人替他摘下](https://slowfolio.app/articles/no-longer-human-dazai/): 1948 年連載還沒登完，太宰治已經不在了。大庭葉藏自判「失去做人的資格」，酒吧媽媽桑卻說他是神一樣的好孩子——哪一個判決，才是這本書？
-- [《思考致富》：一張每天朗讀兩次的紙條，賣了九十年](https://slowfolio.app/articles/think-and-grow-rich-hill/): 1937 年大蕭條裡出版，封面宣稱全球暢銷 6,000 萬冊，拿破崙．希爾說他訪談了 500 多位成功者。但卡內基的委託查無紀錄——這張紙條，到底是方法，還是魔術？
 
 ## 暢銷書深讀（最近 10 本）
 - [《午夜圖書館》：後悔之書，為什麼會變薄](https://slowfolio.app/articles/midnight-library-haig/)
@@ -67,6 +67,8 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [Why We Make New Year's Resolutions: An IOU Four Thousand Years Old](https://slowfolio.app/en/articles/why-new-years-resolutions/): Babylonians promised to return farm tools, Romans paid debts and cleaned house, and in 1671 a Scottish widow wrote 'Resolutions' in her diary. Approach goals succeed 58.9 percent of the time, avoidance goals 47.1 — how the IOU is written decides whether it bounces.
+- [Why New Year's Eve Means Taipei 101 Fireworks: A Tower That Has Burned Like a Candle for Over Twenty Years](https://slowfolio.app/en/articles/taipei-101-new-year-fireworks/): Unfinished in 2003 it learned to count down first; in 2004 it burned for 35 seconds, later up to 30,000 shells and NT$60 million, then the air pushed it back to 16,000. What Taiwan looks up at each year — fireworks, or an island-wide roll call?
 - [Fooled by Randomness: One Lucky Man Standing in a Graveyard of Empty Chairs](https://slowfolio.app/en/articles/fooled-by-randomness-taleb/): Published in 2001 as the dot-com bubble burst, the first volume of the Incerto trilogy. No reliable cumulative sales figure can be found, but its question still stings: how much of what you call skill is actually luck?
 - [Kim Ji-young, Born 1982: Borrowing Other Women's Mouths to Speak Her Own Life](https://slowfolio.app/en/articles/kim-ji-young-1982/): Published in 2016 and past 1,000,000 copies within two years, dismissed by the literary world yet voiced by its readers: why has a woman who can only tell the truth as her mother or her senior kept Korea arguing for nearly a decade?
 - [Why the Sky Is Blue: The Air Is a Sieve That Catches Blue Light](https://slowfolio.app/en/articles/why-sky-is-blue/): A child asks it in five seconds; physics needed four hundred years. Blue is not the sky’s colour but sunlight sieved by air and read by eyes — and on Mars, the sunset is blue instead.
@@ -75,5 +77,3 @@
 - [21 Lessons for the 21st Century: A Weather Station in the Storm, Its Compass Pointing at Your Own Mind](https://slowfolio.app/en/articles/21-lessons-harari/): Published in 2018 and selling some four million copies in its first year, Harari ends his tour of algorithms, nationalism and fake news with a lesson on meditation. Teacher's compass, or salesman's sugar coating?
 - [Why 26 December Is Called Boxing Day: A Box Holding a Year's IOU](https://slowfolio.app/en/articles/why-boxing-day/): Nothing to do with boxing: the church alms box, the postman's tip and the servant's leftovers compete for one name
 - [Why Taiwan Has 25 December Off: One Square, Shared by a Constitution and Christmas](https://slowfolio.app/en/articles/why-taiwan-december-25-holiday/): Constitution Day vanished for twenty-four years and came back; the same calendar square still houses two households
-- [No Longer Human: A Clown Mask Worn for a Lifetime, Removed at Last by Someone Else](https://slowfolio.app/en/articles/no-longer-human-dazai/): The serial had not finished running in 1948 when Dazai Osamu died. Ōba Yōzō judges himself disqualified as a human being; the bar madam calls him an angel of a boy. Which verdict is the book?
-- [Think and Grow Rich: The Slip of Paper Read Aloud Twice a Day, Still Selling After Ninety Years](https://slowfolio.app/en/articles/think-and-grow-rich-hill/): Published in the Depression in 1937, its cover claims 60 million copies, and Napoleon Hill said he had interviewed more than 500 successful people. But the Carnegie commission left no record — is the slip a method, or a magic trick?
