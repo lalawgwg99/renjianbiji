@@ -278,7 +278,38 @@
 })();
 
   var toc = document.querySelector('.toc');
+  var tocWrap = document.querySelector('.toc-wrap');
   if (toc && window.innerWidth >= 1100) toc.setAttribute('open', '');
+  if (toc && tocWrap) {
+    var tocLinks = Array.prototype.slice.call(toc.querySelectorAll('a[href^="#"]'));
+    var tocHeads = tocLinks.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
+    var artBody = document.querySelector('.article-body');
+    function tocRail() {
+      if (window.innerWidth < 1280) { toc.classList.remove('toc-rail'); tocWrap.style.minHeight = ''; return; }
+      var wrapRect = tocWrap.getBoundingClientRect();
+      var bodyBottom = artBody ? artBody.getBoundingClientRect().bottom : 9999;
+      var rail = wrapRect.bottom < 104 && bodyBottom > 220;
+      if (rail && !toc.classList.contains('toc-rail')) {
+        tocWrap.style.minHeight = toc.offsetHeight + 'px';
+        toc.setAttribute('open', '');
+        toc.classList.add('toc-rail');
+      } else if (!rail && toc.classList.contains('toc-rail')) {
+        toc.classList.remove('toc-rail');
+        tocWrap.style.minHeight = '';
+      }
+      if (toc.classList.contains('toc-rail')) {
+        var cur = -1;
+        tocHeads.forEach(function(h, i){ if (h && h.getBoundingClientRect().top <= 150) cur = i; });
+        tocLinks.forEach(function(a, i){
+          if (i === cur) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      }
+    }
+    window.addEventListener('scroll', tocRail, {passive:true});
+    window.addEventListener('resize', tocRail);
+    tocRail();
+  }
 
   /* sources: collapsed <details>; open it when a [N] cite is clicked or the URL hash points at a source */
   var srcDet = document.querySelector('.src-details');
@@ -675,6 +706,66 @@
           }
         } catch (e) {}
       });
+    }
+  })();
+
+
+  /* listen queue add/remove (2026-12-30): sf-playlist stays a slug array,
+     the same format the article player resolves via audio-index.json. */
+  (function(){
+    var zh = document.documentElement.lang.indexOf('zh') === 0;
+    function getQ(){ try { var q = JSON.parse(localStorage.getItem('sf-playlist') || '[]'); return Array.isArray(q) ? q : []; } catch(e){ return []; } }
+    function setQ(q){ try { if (q.length) localStorage.setItem('sf-playlist', JSON.stringify(q)); else localStorage.removeItem('sf-playlist'); } catch(e){} }
+    function paint(){
+      var q = getQ();
+      document.querySelectorAll('.queue-add').forEach(function(b){
+        var on = q.indexOf(b.getAttribute('data-slug')) >= 0;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.textContent = on ? (zh ? '已在佇列 ✓' : 'In queue ✓') : (zh ? '加入聽書佇列' : 'Add to listen queue');
+      });
+    }
+    document.querySelectorAll('.queue-add').forEach(function(b){
+      b.addEventListener('click', function(){
+        var slug = b.getAttribute('data-slug'), q = getQ(), i = q.indexOf(slug);
+        if (i >= 0) q.splice(i, 1); else q.push(slug);
+        setQ(q); paint();
+      });
+    });
+    paint();
+    /* today-listen: pick by local date so it rotates daily even between
+       builds; shuffle swaps in another book from the embedded pool. */
+    var poolEl = document.getElementById('today-pool');
+    var tl = document.querySelector('.today-listen');
+    if (poolEl && tl) {
+      var pool = [];
+      try { pool = JSON.parse(poolEl.textContent) || []; } catch(e){}
+      var cur = -1;
+      function show(i){
+        if (!pool.length) return;
+        cur = ((i % pool.length) + pool.length) % pool.length;
+        var b = pool[cur];
+        tl.querySelector('.tl-cover').src = b.cover;
+        tl.querySelector('.tl-cover').alt = b.alt || '';
+        var titleA = tl.querySelector('.tl-title a');
+        titleA.textContent = b.title; titleA.href = b.url;
+        tl.querySelector('.tl-sub').textContent = b.sub;
+        tl.querySelector('.tl-meta').textContent = b.meta;
+        tl.querySelector('.tl-play').href = b.url + '?play=1#listen=0';
+        tl.querySelector('.queue-add').setAttribute('data-slug', b.slug);
+        paint();
+      }
+      if (pool.length) {
+        var now = new Date();
+        var dayNum = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+        show(dayNum % pool.length);
+        var sh = tl.querySelector('.tl-shuffle');
+        if (sh) sh.addEventListener('click', function(){
+          if (pool.length < 2) return;
+          var n = cur;
+          while (n === cur) n = Math.floor(Math.random() * pool.length);
+          show(n);
+        });
+      }
     }
   })();
 

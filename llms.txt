@@ -22,28 +22,28 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
-- [為什麼要訂新年新希望：一張欠了 4,000 年的欠條](https://slowfolio.app/articles/why-new-years-resolutions/): 巴比倫人承諾還農具，羅馬人還債掃除，1671 年一位蘇格蘭寡婦把「決心」寫進日記。研究說接近型目標成功率 58.9%、迴避型只有 47.1%——欠條怎麼寫，決定它會不會跳票。
-- [為什麼跨年要看台北 101 煙火：一棟大樓，點了 20 多年的蠟燭](https://slowfolio.app/articles/taipei-101-new-year-fireworks/): 2003 年它還沒完工就先學會倒數，2004 年只燒 35 秒，後來燒到 30,000 發、6,000 萬元，又被空氣逼回 16,000 發。台灣人每年仰頭看的，到底是煙火，還是一次全島點名？
-- [《隨機騙局》：空椅子的墓園裡，站著一個幸運兒](https://slowfolio.app/articles/fooled-by-randomness-taleb/): 2001 年網路泡沫破裂後出版，《不確定》三部曲的第一部。累計銷量查不到可靠數字，但它問的問題至今刺人：你以為是本事的那件事，有多少只是運氣？
-- [《82年生的金智英》：借別人的嘴，才說得出自己的話](https://slowfolio.app/articles/kim-ji-young-1982/): 2016 年出版，2 年賣破 100 萬冊，文學界不看好、讀者卻替它出聲。一個只能變成母親與學姊才說得出真話的女人，為什麼讓韓國吵了快 10 年？
-- [為什麼天空是藍色的：空氣是一面只攔藍光的篩子](https://slowfolio.app/articles/why-sky-is-blue/): 孩子 5 秒鐘問完的問題，物理學花了 400 年。藍不是天空的顏色，是陽光被空氣篩過、再被眼睛讀出來的顏色；換到火星，夕陽反而是藍的。
-- [為什麼 1 月 1 日是新年：一扇人造的門，兩張臉的門神](https://slowfolio.app/articles/why-january-1-new-year/): 冬至過了，春天還遠，1 月 1 日在天文上什麼都不是。它是羅馬執政官的上班日，被凱撒保留、被教宗裝回去，最後被全世界拿來倒數。
-- [《情緒勒索》：被線牽著的人，第一次看見線](https://slowfolio.app/articles/emotional-blackmail-chou/): 2017 年農曆新年前出版，1 個月賣破 10,000 冊，累計逾 250,000 冊。周慕姿給台灣人一個詞，命名那些「都是為你好」背後的操控——剪刀，又該怎麼用才不傷人？
-- [《21世紀的21堂課》：風暴裡的氣象站，指南針指向自己的心](https://slowfolio.app/articles/21-lessons-harari/): 2018 年出版，第 1 年賣出約 400 萬冊。哈拉瑞談完演算法、國族與假新聞，最後一課卻是冥想——這本書到底是導師的羅盤，還是推銷員的糖衣？
-- [為什麼 12 月 26 日叫 Boxing Day：一個盒子，裝著一整年的欠條](https://slowfolio.app/articles/why-boxing-day/): 跟拳擊無關：教堂的施捨箱、郵差的賞金、僕人的剩菜，三個盒子爭一個名字
-- [為什麼台灣 12 月 25 日放假：一個格子，住了憲法與聖誕節](https://slowfolio.app/articles/why-taiwan-december-25-holiday/): 行憲紀念日消失了 24 年又回來，行事曆上同一格，兩家人還在商量怎麼住
+- [為什麼要有閏年：我們欠太陽的帳，每 4 年還一次](https://slowfolio.app/articles/why-we-have-leap-years/): 回歸年約 365.2422 天，日曆只能記整天。凱撒每 4 年還 1 天還過頭，格里高利刪 10 天再改規則，把利息壓到每年約 26 秒。
+- [為什麼一年有 12 個月：September 明明是「七」](https://slowfolio.app/articles/why-12-months-in-a-year/): 月亮一年轉約 12.37 圈，羅馬人先數 10 個月再補冬天，凱撒把月亮請下台卻留下 12 格。12 不是宇宙設計，是對帳對出來的慣性。
+- [《蘋果橘子經濟學》：切開蘋果之前，先問誰在算帳](https://slowfolio.app/articles/freakonomics-levitt-dubner/): 2005 年，經濟學家李維特與記者杜伯納用一把「誘因」的剖刀切開老師、毒販與犯罪率，賣出逾 400 萬冊。20 年後回頭看：有些切口很準，有些還在爭論。
+- [《安靜，就是力量》：一只行李箱，裝著一半人的充電器](https://slowfolio.app/articles/quiet-cain/): 2012 年，律師蘇珊．坎恩提著一箱書走上 TED 舞台，告訴全世界：內向不是缺陷，是另一種充電方式。這本書賣了逾 400 萬冊，也把「內向」變成一種身分。
+- [為什麼換日線是彎的：地球的拉鍊，縫法由人決定](https://slowfolio.app/articles/why-international-date-line-bends/): 吉里巴斯跳過 1994 年最後一天、薩摩亞刪掉 2011 年一個星期五。換日線沒有條約、沒有主人——誰先跨年，是各國自己選的。
+- [為什麼跨年要唱 Auld Lang Syne：一首沒提新年的歌，牽起全世界的圓圈](https://slowfolio.app/articles/why-auld-lang-syne-new-year/): 1788 年從老人嘴裡抄下來的蘇格蘭歌，歌詞裡沒有新年。台灣畢業禮的《驪歌》、日本的《螢之光》、愛丁堡午夜交握的手——原來是同一首歌。
+- [《也許你該找人聊聊》：兩張椅子之間，坐著同一個人](https://slowfolio.app/articles/maybe-you-should-talk-to-someone/): 2019 年出版即登紐約時報暢銷榜。心理師葛利布一邊聽 4 位個案說話，一邊哭著坐在自己心理師的椅子上——這本書寫的是，被聽見到底是什麼感覺。
+- [《追風箏的孩子》：一根斷線，牽了 20 多年才接回去](https://slowfolio.app/articles/kite-runner-hosseini/): 2003 年出版、紐約時報暢銷榜 103 週。阿米爾在巷子裡沉默的那一刻，線就斷了——這本書寫的是，一個人要花多久，才敢回去把線接上。
+- [為什麼台灣有這麼多溫泉：一座島的傷口，冒著熱氣](https://slowfolio.app/articles/why-taiwan-so-many-hot-springs/): 100 多處泉眼、密度世界前 15 名。台灣的溫泉不是景點，是兩塊板塊相撞的裂縫——地震是疼痛，溫泉是招待。
+- [為什麼跨年要倒數：一顆球落下，全城才敢一起喊](https://slowfolio.app/articles/why-new-year-countdown-ball/): 1907 年煙火被禁，報社借了水手的報時球來救場。100 多年後，那顆球成了全世界跨年的指針——倒數喊的不是新年，是同步。
 
 ## 暢銷書深讀（最近 10 本）
-- [《午夜圖書館》：後悔之書，為什麼會變薄](https://slowfolio.app/articles/midnight-library-haig/)
-- [《為什麼我們這樣生活，那樣工作？》：環線上的列車，換得掉嗎](https://slowfolio.app/articles/power-of-habit-duhigg/)
-- [《國家為什麼會失敗》：水閘的鑰匙，握在誰手上](https://slowfolio.app/articles/why-nations-fail/)
-- [《祕密》：磁鐵吸得來迴紋針，吸得來人生嗎](https://slowfolio.app/articles/the-secret-byrne/)
-- [《思考致富》：一張每天朗讀兩次的紙條，賣了九十年](https://slowfolio.app/articles/think-and-grow-rich-hill/)
-- [《人間失格》：小丑面具戴了一輩子，最後是別人替他摘下](https://slowfolio.app/articles/no-longer-human-dazai/)
 - [《21世紀的21堂課》：風暴裡的氣象站，指南針指向自己的心](https://slowfolio.app/articles/21-lessons-harari/)
 - [《情緒勒索》：被線牽著的人，第一次看見線](https://slowfolio.app/articles/emotional-blackmail-chou/)
 - [《82年生的金智英》：借別人的嘴，才說得出自己的話](https://slowfolio.app/articles/kim-ji-young-1982/)
 - [《隨機騙局》：空椅子的墓園裡，站著一個幸運兒](https://slowfolio.app/articles/fooled-by-randomness-taleb/)
+- [《沙丘》：救世主額頭上的警示標籤，讀者看見了嗎](https://slowfolio.app/articles/dune-herbert/)
+- [《連結》：鴿子飛得再快，帶的也可能是一封假訊息](https://slowfolio.app/articles/nexus-harari/)
+- [《追風箏的孩子》：一根斷線，牽了 20 多年才接回去](https://slowfolio.app/articles/kite-runner-hosseini/)
+- [《也許你該找人聊聊》：兩張椅子之間，坐著同一個人](https://slowfolio.app/articles/maybe-you-should-talk-to-someone/)
+- [《安靜，就是力量》：一只行李箱，裝著一半人的充電器](https://slowfolio.app/articles/quiet-cain/)
+- [《蘋果橘子經濟學》：切開蘋果之前，先問誰在算帳](https://slowfolio.app/articles/freakonomics-levitt-dubner/)
 
 # SlowFolio (English)
 
@@ -67,13 +67,13 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
-- [Why We Make New Year's Resolutions: An IOU Four Thousand Years Old](https://slowfolio.app/en/articles/why-new-years-resolutions/): Babylonians promised to return farm tools, Romans paid debts and cleaned house, and in 1671 a Scottish widow wrote 'Resolutions' in her diary. Approach goals succeed 58.9 percent of the time, avoidance goals 47.1 — how the IOU is written decides whether it bounces.
-- [Why New Year's Eve Means Taipei 101 Fireworks: A Tower That Has Burned Like a Candle for Over Twenty Years](https://slowfolio.app/en/articles/taipei-101-new-year-fireworks/): Unfinished in 2003 it learned to count down first; in 2004 it burned for 35 seconds, later up to 30,000 shells and NT$60 million, then the air pushed it back to 16,000. What Taiwan looks up at each year — fireworks, or an island-wide roll call?
-- [Fooled by Randomness: One Lucky Man Standing in a Graveyard of Empty Chairs](https://slowfolio.app/en/articles/fooled-by-randomness-taleb/): Published in 2001 as the dot-com bubble burst, the first volume of the Incerto trilogy. No reliable cumulative sales figure can be found, but its question still stings: how much of what you call skill is actually luck?
-- [Kim Ji-young, Born 1982: Borrowing Other Women's Mouths to Speak Her Own Life](https://slowfolio.app/en/articles/kim-ji-young-1982/): Published in 2016 and past 1,000,000 copies within two years, dismissed by the literary world yet voiced by its readers: why has a woman who can only tell the truth as her mother or her senior kept Korea arguing for nearly a decade?
-- [Why the Sky Is Blue: The Air Is a Sieve That Catches Blue Light](https://slowfolio.app/en/articles/why-sky-is-blue/): A child asks it in five seconds; physics needed four hundred years. Blue is not the sky’s colour but sunlight sieved by air and read by eyes — and on Mars, the sunset is blue instead.
-- [Why 1 January Is New Year’s Day: A Man-Made Door and Its Two-Faced God](https://slowfolio.app/en/articles/why-january-1-new-year/): The solstice has passed, spring is far away, and astronomically 1 January is nothing at all. It was a Roman consul’s first day at work, kept by Caesar, restored by a pope, and finally adopted by the whole world for its countdown.
-- [Emotional Blackmail: The Person Pulled by Strings Sees Them for the First Time](https://slowfolio.app/en/articles/emotional-blackmail-chou/): Published just before Lunar New Year 2017, selling over 10,000 copies in a month and more than 250,000 since, Chou Mu-Tzu gave Taiwan a word for the control hiding inside "it is all for your own good". How should the scissors be used without wounding?
-- [21 Lessons for the 21st Century: A Weather Station in the Storm, Its Compass Pointing at Your Own Mind](https://slowfolio.app/en/articles/21-lessons-harari/): Published in 2018 and selling some four million copies in its first year, Harari ends his tour of algorithms, nationalism and fake news with a lesson on meditation. Teacher's compass, or salesman's sugar coating?
-- [Why 26 December Is Called Boxing Day: A Box Holding a Year's IOU](https://slowfolio.app/en/articles/why-boxing-day/): Nothing to do with boxing: the church alms box, the postman's tip and the servant's leftovers compete for one name
-- [Why Taiwan Has 25 December Off: One Square, Shared by a Constitution and Christmas](https://slowfolio.app/en/articles/why-taiwan-december-25-holiday/): Constitution Day vanished for twenty-four years and came back; the same calendar square still houses two households
+- [Why Do We Have Leap Years? A Debt to the Sun, Paid Every Four Years](https://slowfolio.app/en/articles/why-we-have-leap-years/): The tropical year is about 365.2422 days and calendars count whole days. Caesar overpaid every four years; Gregory deleted ten days and rewrote the rule, cutting the interest to about twenty-six seconds a year.
+- [Why Are There 12 Months in a Year? September Means “Seven”](https://slowfolio.app/en/articles/why-12-months-in-a-year/): The Moon cycles about 12.37 times a year, Rome counted ten months then supplied the winter, and Caesar dismissed the Moon but kept its twelve compartments.
+- [Freakonomics: Before Cutting the Apple, Ask Who Is Counting](https://slowfolio.app/en/articles/freakonomics-levitt-dubner/): In 2005, economist Steven Levitt and journalist Stephen Dubner cut open teachers, drug dealers, and crime rates with the scalpel of incentives, selling over four million copies. Twenty years on, some cuts were precise and some are still argued over.
+- [Quiet: A Suitcase Carrying Half the World's Charger](https://slowfolio.app/en/articles/quiet-cain/): In 2012, lawyer Susan Cain carried a suitcase of books onto the TED stage and told the world introversion is not a defect but another way of recharging. The book sold over four million copies — and turned introversion into an identity.
+- [Why Is the International Date Line Bent? Earth’s Zipper, Stitched by People](https://slowfolio.app/en/articles/why-international-date-line-bends/): Kiribati skipped the last day of 1994; Samoa deleted a Friday in 2011. The date line has no treaty and no owner — who reaches the New Year first is a choice countries make.
+- [Why Do We Sing “Auld Lang Syne” on New Year’s Eve? A Song That Never Mentions the New Year](https://slowfolio.app/en/articles/why-auld-lang-syne-new-year/): Taken down from an old man’s singing in 1788, the Scots song never mentions the new year — yet it is also Taiwan’s graduation farewell and Japan’s “Hotaru no Hikari.”
+- [Maybe You Should Talk to Someone: The Same Person Sits in Both Chairs](https://slowfolio.app/en/articles/maybe-you-should-talk-to-someone/): An instant New York Times bestseller in 2019. Therapist Lori Gottlieb listens to four patients while crying in her own therapist’s chair — a book about what it feels like to be heard.
+- [The Kite Runner: A Cut String That Took Over Twenty Years to Mend](https://slowfolio.app/en/articles/kite-runner-hosseini/): Published in 2003 and on the New York Times bestseller list for 103 weeks. The string broke the moment Amir stayed silent in the alley — this is a book about how long it takes to dare to go back and mend it.
+- [Why Does Taiwan Have So Many Hot Springs? An Island's Wound, Still Steaming](https://slowfolio.app/en/articles/why-taiwan-so-many-hot-springs/): More than a hundred springs, among the densest on Earth. Taiwan's hot springs are not attractions but cracks from a plate collision — earthquakes are the pain, hot springs the hospitality.
+- [Why Do We Count Down on New Year's Eve? One Ball Falls, and a City Dares to Shout Together](https://slowfolio.app/en/articles/why-new-year-countdown-ball/): When fireworks were banned in 1907, a newspaper borrowed the sailors' time ball to save its party. A century later that ball is the world's New Year pointer — the countdown shouts not the year, but synchrony.

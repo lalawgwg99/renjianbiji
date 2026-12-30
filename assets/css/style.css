@@ -220,6 +220,21 @@ html[lang="en"] .main-nav a{padding:12px 8px}
 .toc li{padding:0;font-size:15px}
 .toc a{color:var(--ink2);display:block;padding:11px 0}
 .toc .chno{color:var(--gold-text);font-weight:700;margin-right:6px}
+/* desktop reading rail (2026-12-28 design study): inline TOC does the preview
+   job at the top; once scrolled past, it becomes a fixed right rail in the
+   margin (article column stays 720px centred) with scroll-spy. Mobile keeps
+   the collapsible inline TOC + progress label. */
+@media(min-width:1280px){
+.toc.toc-rail{position:fixed;top:104px;left:calc(50% + 400px);width:228px;max-height:calc(100vh - 150px);overflow-y:auto;margin:0;border-top:0;border-bottom:0;border-left:1px solid var(--line);padding:2px 4px 2px 18px;z-index:60}
+.toc.toc-rail summary{padding:2px 0 10px;min-height:0;cursor:default;font-size:14px;letter-spacing:.18em}
+.toc.toc-rail summary::after{display:none}
+.toc.toc-rail ol{padding:0;list-style:none}
+.toc.toc-rail li{font-size:14px;line-height:1.55}
+.toc.toc-rail a{padding:7px 0;color:var(--muted)}
+.toc.toc-rail a:hover{color:var(--ink)}
+.toc.toc-rail a[aria-current="true"]{color:var(--ink);font-weight:700}
+}
+.article-body h2{scroll-margin-top:112px}
 .article-body{font-size:var(--art-size,19px);line-height:1.95}
 .article-body h2{font-size:26px;margin:44px 0 14px;line-height:1.4}
 @media(max-width:640px){.article-body h2{font-size:22px}}
@@ -409,6 +424,18 @@ body.dark-read .ap-mini .apm-play{background:#EDE9DB;color:#151613}
 .policy p,.policy li{line-height:1.9;color:var(--ink2)}
 .policy ul{padding-left:22px}
 .policy li{margin:7px 0}
+/* my shelf (2026-12-30 retention): saved/continue lists, hairlines only */
+.shelf-sec{margin-top:36px}
+.shelf-sec h2{border-bottom:1px solid var(--gold);padding-bottom:10px}
+.shelf-list{list-style:none;margin:0;padding:0}
+.shelf-list li{display:flex;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.shelf-row{flex:1;min-width:0;display:block;padding:10px 0;min-height:44px;color:var(--ink);text-decoration:none}
+.shelf-row:hover .shelf-t{color:var(--green)}
+.shelf-t{display:block;font-size:18px;font-weight:600;line-height:1.45}
+.shelf-m{display:block;font-family:var(--sans);font-size:14px;color:var(--muted);line-height:1.6;margin-top:2px}
+.shelf-rm{flex:0 0 auto;background:none;border:0;border-bottom:1px solid var(--line2);color:var(--muted);font-family:var(--sans);font-size:13.5px;padding:12px 8px;min-height:44px;cursor:pointer}
+.shelf-empty{border-left:3px solid var(--gold);padding:4px 0 4px 18px;margin-top:28px}
+.shelf-note{font-family:var(--sans);font-size:14px;color:var(--muted);line-height:1.8}
 /* 404 */
 .notfound{max-width:var(--art);margin:0 auto;padding:80px 24px;text-align:center}
 .notfound h1{font-size:40px}
@@ -489,6 +516,55 @@ body.dark-read .cover-hero{background:#151613;border-color:#2C2C28}
 body.dark-read .cover-strip{background:#151613;border-color:#2C2C28}
 body.dark-read .cover-strip a{color:#EDE9DB}
 body.dark-read .cover-text h1 a{color:#EDE9DB}
+
+/* today-listen + queue + quiz (2026-12-30 listen-first pivot): hairlines, no cards, no pills */
+.today-listen{display:grid;grid-template-columns:150px 1fr;gap:28px;padding:28px 0 8px;border-bottom:1px solid var(--line2)}
+.today-listen img{width:150px;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--line);border-radius:4px;box-shadow:0 10px 28px rgba(27,27,24,.14)}
+.tl-eyebrow{font-family:var(--sans);font-size:13px;letter-spacing:.22em;color:var(--gold-text);font-weight:700;margin:0}
+.tl-title{font-family:var(--serif);font-size:30px;font-weight:700;line-height:1.4;margin:10px 0 0}
+.tl-title a{color:var(--ink)}
+.tl-sub{font-size:16px;line-height:1.85;color:var(--ink2);margin:10px 0 0;max-width:38em}
+.tl-meta{font-family:var(--sans);font-size:14px;color:var(--muted);margin:10px 0 0}
+.tl-actions{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:14px;font-family:var(--sans);font-size:15px}
+.tl-play{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:3px}
+.tl-play:hover{text-decoration:none;color:var(--gold-text)}
+.queue-add,.tl-shuffle,.quiz-share-btn{background:none;border:0;border-bottom:1px solid var(--line2);color:var(--ink2);font-family:var(--sans);font-size:14.5px;padding:12px 2px;min-height:44px;cursor:pointer}
+.queue-add:hover,.tl-shuffle:hover,.quiz-share-btn:hover{color:var(--gold-text);border-color:var(--gold)}
+.queue-add[aria-pressed="true"]{color:var(--gold-text);font-weight:700;border-color:var(--gold)}
+.tl-quiz{font-family:var(--sans);font-size:14.5px;color:var(--muted);margin:16px 0 0}
+.tl-quiz a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);border-bottom:1px solid var(--gold)}
+.cover-listen{margin-top:16px;font-size:15.5px;line-height:1.8;color:var(--gold-text);font-weight:600;max-width:36em}
+.shelf-queue{display:block;width:100%;text-align:left;margin-top:2px}
+.quiz-q{margin-top:34px}
+.quiz-q h2{font-size:21px;margin:0 0 14px}
+.quiz-opts{display:flex;gap:12px;flex-wrap:wrap}
+.quiz-opt{flex:1 1 200px;min-height:52px;padding:12px 18px;background:none;border:1px solid var(--line2);border-radius:2px;font-family:var(--sans);font-size:15.5px;line-height:1.55;color:var(--ink2);cursor:pointer;text-align:left}
+.quiz-opt:hover{border-color:var(--gold)}
+.quiz-opt.chosen{border-color:var(--gold-text);color:var(--gold-text);background:var(--paper2);font-weight:700}
+.quiz-result{margin-top:40px;border-top:2px solid var(--gold);padding-top:22px}
+.quiz-rec{display:grid;grid-template-columns:96px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.quiz-rec img{width:96px;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--line);border-radius:4px}
+.quiz-rec h3{font-family:var(--serif);font-size:21px;margin:0;line-height:1.45}
+.quiz-rec h3 a{color:var(--ink)}
+.quiz-why{font-size:15.5px;line-height:1.85;color:var(--ink2);margin:8px 0 0}
+.quiz-rec .tl-actions{margin-top:8px}
+.quiz-share{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:20px;font-family:var(--sans);font-size:15px}
+.quiz-share a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);border-bottom:1px solid var(--gold)}
+.quiz-card-wrap{margin-top:18px}
+.quiz-card-wrap img{max-width:100%;border:1px solid var(--line)}
+@media(max-width:640px){.today-listen{grid-template-columns:104px 1fr;gap:18px}.today-listen img{width:104px}.tl-title{font-size:23px}.quiz-rec{grid-template-columns:72px 1fr;gap:14px}.quiz-rec img{width:72px}.quiz-opt{flex-basis:100%}}
+/* bedtime stories (2026-12-30): hairline rows, big calm type, no cards/pills */
+.bed-row{display:grid;grid-template-columns:160px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}
+.bed-row img{width:160px;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:4px}
+.bed-row h3{font-family:var(--serif);font-size:22px;margin:0;line-height:1.45}
+.bed-row h3 a{color:var(--ink)}
+.bed-meta{font-family:var(--sans);font-size:14px;color:var(--gold-text);font-weight:700;margin:6px 0 0}
+.bed-sub{font-size:15.5px;line-height:1.8;color:var(--ink2);margin:6px 0 0}
+.bed-hero{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:4px;margin:18px 0 6px}
+.bed-body{font-size:20px;line-height:2.05;color:var(--ink)}
+.bed-body p{margin:0 0 1.1em}
+.bed-src{font-family:var(--sans);font-size:13.5px;color:var(--muted);margin-top:28px;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:640px){.bed-row{grid-template-columns:104px 1fr;gap:14px}.bed-row img{width:104px}.bed-row h3{font-size:19px}.bed-body{font-size:18.5px}}
 /* ---------- print / save as PDF: hide chrome, keep title/body/figures/cross-era/sources, force light ---------- */
 @media print{
   .site-header,.progress,.progress-label,.audio-player,.ap-mini,.resume-listen,.article-tools,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links,.shelf-buy,.books-buy-note,.cross-ref,.like-row,.crosslink,.discuss,.next-read{display:none!important}
