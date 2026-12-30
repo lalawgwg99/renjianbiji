@@ -736,6 +736,38 @@
        builds; shuffle swaps in another book from the embedded pool. */
     var poolEl = document.getElementById('today-pool');
     var tl = document.querySelector('.today-listen');
+    /* daily digest: bedtime story + line of the day rotate by local date */
+    var dailyEl = document.getElementById('daily-pool');
+    if (dailyEl) {
+      try {
+        var dp = JSON.parse(dailyEl.textContent) || {};
+        var dn = new Date();
+        var dnum = Math.floor(Date.UTC(dn.getFullYear(), dn.getMonth(), dn.getDate()) / 86400000);
+        var dateEl = document.getElementById('daily-date');
+        if (dateEl) dateEl.textContent = zh ? (dn.getMonth() + 1) + ' 月 ' + dn.getDate() + ' 日' : dn.toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
+        if (dp.bed && dp.bed.length) {
+          var bed = dp.bed[dnum % dp.bed.length];
+          var bt = document.querySelector('.daily-bed-title');
+          if (bt) { bt.textContent = bed.title; bt.href = bed.url; }
+          var bm = document.querySelector('.daily-bed-meta');
+          if (bm) bm.textContent = bed.meta;
+          var bp = document.querySelector('.daily-bed-play');
+          if (bp) bp.href = bed.url + '?play=1#listen=0';
+          var bq = document.querySelector('.daily-bed-queue');
+          if (bq) bq.setAttribute('data-slug', bed.slug);
+        }
+        if (dp.quote && dp.quote.length) {
+          var quo = dp.quote[(dnum + 37) % dp.quote.length];
+          var qEl = document.querySelector('.daily-quote');
+          if (qEl) qEl.textContent = quo.quote;
+          var ql = document.querySelector('.daily-quote-link');
+          if (ql) { ql.textContent = '《' + quo.book + '》'; ql.href = quo.url; }
+          var qa = document.querySelector('.daily-quote-author');
+          if (qa) qa.textContent = quo.author || '';
+        }
+        paint();
+      } catch(e){}
+    }
     if (poolEl && tl) {
       var pool = [];
       try { pool = JSON.parse(poolEl.textContent) || []; } catch(e){}
@@ -752,6 +784,8 @@
         tl.querySelector('.tl-meta').textContent = b.meta;
         tl.querySelector('.tl-play').href = b.url + '?play=1#listen=0';
         tl.querySelector('.queue-add').setAttribute('data-slug', b.slug);
+        var art = tl.querySelector('.cover-art');
+        if (art) { art.href = b.url; art.setAttribute('aria-label', b.title); }
         paint();
       }
       if (pool.length) {
