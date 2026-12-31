@@ -22,6 +22,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [《引爆趨勢》：坡頂那雙鞋，25 年後作者回來拆坡](https://slowfolio.app/articles/tipping-point-gladwell/): 2000 年，葛拉威爾用一雙麂皮鞋教世界找引爆點，賣出逾 200 萬冊。25 年後他公開說破窗那章「我錯了」——這本書真正的續集，是作者自己的認錯。
 - [《美麗新世界》：瓶子裡的人，為什麼替瓶子辯護](https://slowfolio.app/articles/brave-new-world-huxley/): 1932 年，赫胥黎寫了一個沒有痛苦、娛樂管夠、人人滿意自己位置的世界。近百年後回頭看：最可怕的控制不是棍子，是快樂——而且是我們自己按的按鈕。
 - [為什麼台灣元旦要升旗：一面旗，兩個生日](https://slowfolio.app/articles/why-taiwan-new-year-flag-raising/): 1 月 1 日既是新年，也是 1912 年開國紀念日。清晨 6 點半的升旗，把時間翻頁和國家生日縫在同一個早晨。
 - [為什麼煙火有不同顏色：每種金屬，只能簽自己的名](https://slowfolio.app/articles/why-fireworks-have-colors/): 鍶簽紅、鋇簽綠、銅簽藍、鈉簽黃。19 世紀以前火不夠熱，夜空只有金色；化學把溫度推上去，元素的指紋才遲到登場。
@@ -31,10 +32,8 @@
 - [《安靜，就是力量》：一只行李箱，裝著一半人的充電器](https://slowfolio.app/articles/quiet-cain/): 2012 年，律師蘇珊．坎恩提著一箱書走上 TED 舞台，告訴全世界：內向不是缺陷，是另一種充電方式。這本書賣了逾 400 萬冊，也把「內向」變成一種身分。
 - [為什麼換日線是彎的：地球的拉鍊，縫法由人決定](https://slowfolio.app/articles/why-international-date-line-bends/): 吉里巴斯跳過 1994 年最後一天、薩摩亞刪掉 2011 年一個星期五。換日線沒有條約、沒有主人——誰先跨年，是各國自己選的。
 - [為什麼跨年要唱 Auld Lang Syne：一首沒提新年的歌，牽起全世界的圓圈](https://slowfolio.app/articles/why-auld-lang-syne-new-year/): 1788 年從老人嘴裡抄下來的蘇格蘭歌，歌詞裡沒有新年。台灣畢業禮的《驪歌》、日本的《螢之光》、愛丁堡午夜交握的手——原來是同一首歌。
-- [《也許你該找人聊聊》：兩張椅子之間，坐著同一個人](https://slowfolio.app/articles/maybe-you-should-talk-to-someone/): 2019 年出版即登紐約時報暢銷榜。心理師葛利布一邊聽 4 位個案說話，一邊哭著坐在自己心理師的椅子上——這本書寫的是，被聽見到底是什麼感覺。
 
 ## 暢銷書深讀（最近 10 本）
-- [《情緒勒索》：被線牽著的人，第一次看見線](https://slowfolio.app/articles/emotional-blackmail-chou/)
 - [《82年生的金智英》：借別人的嘴，才說得出自己的話](https://slowfolio.app/articles/kim-ji-young-1982/)
 - [《隨機騙局》：空椅子的墓園裡，站著一個幸運兒](https://slowfolio.app/articles/fooled-by-randomness-taleb/)
 - [《沙丘》：救世主額頭上的警示標籤，讀者看見了嗎](https://slowfolio.app/articles/dune-herbert/)
@@ -44,6 +43,7 @@
 - [《安靜，就是力量》：一只行李箱，裝著一半人的充電器](https://slowfolio.app/articles/quiet-cain/)
 - [《蘋果橘子經濟學》：切開蘋果之前，先問誰在算帳](https://slowfolio.app/articles/freakonomics-levitt-dubner/)
 - [《美麗新世界》：瓶子裡的人，為什麼替瓶子辯護](https://slowfolio.app/articles/brave-new-world-huxley/)
+- [《引爆趨勢》：坡頂那雙鞋，25 年後作者回來拆坡](https://slowfolio.app/articles/tipping-point-gladwell/)
 
 # SlowFolio (English)
 
@@ -67,6 +67,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [The Tipping Point: The Shoes at the Crest, and the Author Who Returned to Dismantle the Slope](https://slowfolio.app/en/articles/tipping-point-gladwell/): In 2000 Gladwell used a pair of suede shoes to teach the world to find tipping points, selling over two million copies. Twenty-five years on he said of the broken-windows chapter, 'I was wrong' — the book's real sequel is its author's admission.
 - [Brave New World: Why People Inside the Bottle Defend the Bottle](https://slowfolio.app/en/articles/brave-new-world-huxley/): In 1932 Huxley imagined a world without pain, with unlimited entertainment, where everyone is content with their place. Nearly a century on, the scariest control is not the stick but pleasure — pressed by our own hands.
 - [Why Does Taiwan Raise the Flag on New Year's Morning? One Flag, Two Birthdays](https://slowfolio.app/en/articles/why-taiwan-new-year-flag-raising/): 1 January is both New Year's Day and the 1912 founding day. The half-past-six flag-raising stitches the turning of time and the nation's birthday into one morning.
 - [Why Do Fireworks Have Different Colours? Every Metal Can Only Sign Its Own Name](https://slowfolio.app/en/articles/why-fireworks-have-colors/): Strontium signs red, barium green, copper blue, sodium yellow. Before the nineteenth century the fire was not hot enough and the sky was gold; chemistry raised the temperature and the elements' fingerprints arrived, late.
@@ -76,4 +77,3 @@
 - [Quiet: A Suitcase Carrying Half the World's Charger](https://slowfolio.app/en/articles/quiet-cain/): In 2012, lawyer Susan Cain carried a suitcase of books onto the TED stage and told the world introversion is not a defect but another way of recharging. The book sold over four million copies — and turned introversion into an identity.
 - [Why Is the International Date Line Bent? Earth’s Zipper, Stitched by People](https://slowfolio.app/en/articles/why-international-date-line-bends/): Kiribati skipped the last day of 1994; Samoa deleted a Friday in 2011. The date line has no treaty and no owner — who reaches the New Year first is a choice countries make.
 - [Why Do We Sing “Auld Lang Syne” on New Year’s Eve? A Song That Never Mentions the New Year](https://slowfolio.app/en/articles/why-auld-lang-syne-new-year/): Taken down from an old man’s singing in 1788, the Scots song never mentions the new year — yet it is also Taiwan’s graduation farewell and Japan’s “Hotaru no Hikari.”
-- [Maybe You Should Talk to Someone: The Same Person Sits in Both Chairs](https://slowfolio.app/en/articles/maybe-you-should-talk-to-someone/): An instant New York Times bestseller in 2019. Therapist Lori Gottlieb listens to four patients while crying in her own therapist’s chair — a book about what it feels like to be heard.
