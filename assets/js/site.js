@@ -783,7 +783,7 @@
         tl.querySelector('.tl-sub').textContent = b.sub;
         tl.querySelector('.tl-meta').textContent = b.meta;
         tl.querySelector('.tl-play').href = b.url + '?play=1#listen=0';
-        tl.querySelector('.queue-add').setAttribute('data-slug', b.slug);
+        var qa = tl.querySelector('.queue-add'); if (qa) qa.setAttribute('data-slug', b.slug);
         var art = tl.querySelector('.cover-art');
         if (art) { art.href = b.url; art.setAttribute('aria-label', b.title); }
         paint();

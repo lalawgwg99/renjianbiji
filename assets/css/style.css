@@ -619,6 +619,38 @@ body.dark-read .today-hero .tl-play{background:#EDE9DB;color:#151613}
   .to-top{bottom:calc(76px + env(safe-area-inset-bottom))!important}
 }
 body.dark-read .bottom-nav{background:#151613;border-color:#2C2C28}
+
+/* homepage slim + focal hierarchy (2026-12-31 owner: too much repeated text;
+   one hero only, everything else demoted) */
+.today-hero .tl-title{font-size:clamp(42px,5vw,68px)}
+.today-hero .tl-play{padding:16px 36px;font-size:18px;font-weight:700}
+.today-hero .cover-text{padding-top:clamp(40px,6vw,84px);padding-bottom:clamp(40px,6vw,84px)}
+.hero-position{font-family:var(--serif);font-size:clamp(20px,2.2vw,27px);font-weight:700;color:var(--ink);margin:14px 0 0;line-height:1.5}
+.today-hero .cover-kicker{font-size:13px;letter-spacing:.24em;color:var(--muted)}
+.home-main .section{padding:42px 0 4px}
+.home-main .section-head h2{font-size:23px;color:var(--ink2);font-weight:700}
+.home-main .daily-digest{padding:26px 0 2px}
+.home-main .daily-head h2{font-size:20px;color:var(--ink2)}
+.home-main .daily-item h3{font-size:18px}
+.home-main .daily-item h3 a{color:var(--ink2)}
+.home-main .daily-quote{font-size:16.5px;line-height:1.7;color:var(--ink2)}
+.home-main .daily-kicker{color:var(--muted)}
+.home-main .series-block{border-top:1px solid var(--line2);padding:16px 0 2px}
+.home-main .series-block h3{font-size:19px;margin:0}
+.home-main .series-block h3 a{color:var(--ink2)}
+.home-main .series-count{font-family:var(--sans);font-size:13.5px;color:var(--muted);margin:4px 0 0}
+.home-main .art-list h3{font-size:18px;color:var(--ink2)}
+.home-main .cat-card h3{font-size:17px;color:var(--ink2)}
+.home-main .shelf-card h3{color:var(--ink2)}
+.home-main .book-tag{color:var(--muted);font-weight:600}
+@media(max-width:760px){
+  .today-hero .cover-art{padding:26px 20px 4px}
+  .today-hero .cover-art img{max-height:31svh}
+  .today-hero .cover-text{padding:18px 22px 34px}
+  .today-hero .tl-title{font-size:38px;margin-top:8px}
+  .today-hero .tl-play{padding:15px 32px}
+  .home-main .section-head h2{font-size:21px}
+}
 /* ---------- print / save as PDF: hide chrome, keep title/body/figures/cross-era/sources, force light ---------- */
 @media print{
   .site-header,.bottom-nav,.progress,.progress-label,.audio-player,.ap-mini,.resume-listen,.article-tools,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links,.shelf-buy,.books-buy-note,.cross-ref,.like-row,.crosslink,.discuss,.next-read{display:none!important}
