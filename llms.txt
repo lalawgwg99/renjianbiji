@@ -22,6 +22,7 @@
 - [台灣](https://slowfolio.app/category/taiwan/)
 
 ## 代表文章
+- [為什麼天冷會發抖、起雞皮疙瘩：身體守著一間 37 度的老房子](https://slowfolio.app/articles/why-we-shiver-and-get-goosebumps/): 冷風一吹，手臂先起疙瘩、肩膀先縮起來。那不是軟弱，是一間老房子在守夜：關窗、拉簾、燒爐——其中拉簾那招沒毛可用，卻連著幹細胞。
 - [《引爆趨勢》：坡頂那雙鞋，25 年後作者回來拆坡](https://slowfolio.app/articles/tipping-point-gladwell/): 2000 年，葛拉威爾用一雙麂皮鞋教世界找引爆點，賣出逾 200 萬冊。25 年後他公開說破窗那章「我錯了」——這本書真正的續集，是作者自己的認錯。
 - [《美麗新世界》：瓶子裡的人，為什麼替瓶子辯護](https://slowfolio.app/articles/brave-new-world-huxley/): 1932 年，赫胥黎寫了一個沒有痛苦、娛樂管夠、人人滿意自己位置的世界。近百年後回頭看：最可怕的控制不是棍子，是快樂——而且是我們自己按的按鈕。
 - [為什麼台灣元旦要升旗：一面旗，兩個生日](https://slowfolio.app/articles/why-taiwan-new-year-flag-raising/): 1 月 1 日既是新年，也是 1912 年開國紀念日。清晨 6 點半的升旗，把時間翻頁和國家生日縫在同一個早晨。
@@ -31,7 +32,6 @@
 - [《蘋果橘子經濟學》：切開蘋果之前，先問誰在算帳](https://slowfolio.app/articles/freakonomics-levitt-dubner/): 2005 年，經濟學家李維特與記者杜伯納用一把「誘因」的剖刀切開老師、毒販與犯罪率，賣出逾 400 萬冊。20 年後回頭看：有些切口很準，有些還在爭論。
 - [《安靜，就是力量》：一只行李箱，裝著一半人的充電器](https://slowfolio.app/articles/quiet-cain/): 2012 年，律師蘇珊．坎恩提著一箱書走上 TED 舞台，告訴全世界：內向不是缺陷，是另一種充電方式。這本書賣了逾 400 萬冊，也把「內向」變成一種身分。
 - [為什麼換日線是彎的：地球的拉鍊，縫法由人決定](https://slowfolio.app/articles/why-international-date-line-bends/): 吉里巴斯跳過 1994 年最後一天、薩摩亞刪掉 2011 年一個星期五。換日線沒有條約、沒有主人——誰先跨年，是各國自己選的。
-- [為什麼跨年要唱 Auld Lang Syne：一首沒提新年的歌，牽起全世界的圓圈](https://slowfolio.app/articles/why-auld-lang-syne-new-year/): 1788 年從老人嘴裡抄下來的蘇格蘭歌，歌詞裡沒有新年。台灣畢業禮的《驪歌》、日本的《螢之光》、愛丁堡午夜交握的手——原來是同一首歌。
 
 ## 暢銷書深讀（最近 10 本）
 - [《82年生的金智英》：借別人的嘴，才說得出自己的話](https://slowfolio.app/articles/kim-ji-young-1982/)
@@ -67,6 +67,7 @@
 - [Taiwan](https://slowfolio.app/en/category/taiwan/)
 
 ## Recent articles
+- [Why Do We Shiver and Get Goosebumps? The Body Guards a 37-Degree Old House](https://slowfolio.app/en/articles/why-we-shiver-and-get-goosebumps/): A cold wind rises and the arm bumps up before you can complain. That is not weakness; it is an old house keeping watch, shutting windows, drawing curtains and stoking the stove, and the curtain, though furless, is wired to stem cells.
 - [The Tipping Point: The Shoes at the Crest, and the Author Who Returned to Dismantle the Slope](https://slowfolio.app/en/articles/tipping-point-gladwell/): In 2000 Gladwell used a pair of suede shoes to teach the world to find tipping points, selling over two million copies. Twenty-five years on he said of the broken-windows chapter, 'I was wrong' — the book's real sequel is its author's admission.
 - [Brave New World: Why People Inside the Bottle Defend the Bottle](https://slowfolio.app/en/articles/brave-new-world-huxley/): In 1932 Huxley imagined a world without pain, with unlimited entertainment, where everyone is content with their place. Nearly a century on, the scariest control is not the stick but pleasure — pressed by our own hands.
 - [Why Does Taiwan Raise the Flag on New Year's Morning? One Flag, Two Birthdays](https://slowfolio.app/en/articles/why-taiwan-new-year-flag-raising/): 1 January is both New Year's Day and the 1912 founding day. The half-past-six flag-raising stitches the turning of time and the nation's birthday into one morning.
@@ -76,4 +77,3 @@
 - [Freakonomics: Before Cutting the Apple, Ask Who Is Counting](https://slowfolio.app/en/articles/freakonomics-levitt-dubner/): In 2005, economist Steven Levitt and journalist Stephen Dubner cut open teachers, drug dealers, and crime rates with the scalpel of incentives, selling over four million copies. Twenty years on, some cuts were precise and some are still argued over.
 - [Quiet: A Suitcase Carrying Half the World's Charger](https://slowfolio.app/en/articles/quiet-cain/): In 2012, lawyer Susan Cain carried a suitcase of books onto the TED stage and told the world introversion is not a defect but another way of recharging. The book sold over four million copies — and turned introversion into an identity.
 - [Why Is the International Date Line Bent? Earth’s Zipper, Stitched by People](https://slowfolio.app/en/articles/why-international-date-line-bends/): Kiribati skipped the last day of 1994; Samoa deleted a Friday in 2011. The date line has no treaty and no owner — who reaches the New Year first is a choice countries make.
-- [Why Do We Sing “Auld Lang Syne” on New Year’s Eve? A Song That Never Mentions the New Year](https://slowfolio.app/en/articles/why-auld-lang-syne-new-year/): Taken down from an old man’s singing in 1788, the Scots song never mentions the new year — yet it is also Taiwan’s graduation farewell and Japan’s “Hotaru no Hikari.”
