@@ -445,6 +445,7 @@
     var queueBtn = ap.querySelector('.ap-queue');
     var prevBtn = ap.querySelector('.ap-prev');
     var nextBtn = ap.querySelector('.ap-next');
+    var heroBtn = document.querySelector('.hero-listen button');
     var mini = document.querySelector('.ap-mini');
     var miniPlay = mini ? mini.querySelector('.apm-play') : null;
     var miniTitle = mini ? mini.querySelector('.apm-title a') : null;
@@ -475,6 +476,7 @@
     function setPlayGlyph(){
       var g = au.paused ? '▶' : '❚❚';
       if (playBtn) playBtn.textContent = g;
+      if (heroBtn) { var hg = heroBtn.querySelector('.hl-glyph'); if (hg) hg.textContent = g; }
       if (miniPlay) miniPlay.textContent = g;
       ap.classList.toggle('is-playing', !au.paused);
       if (mini) mini.classList.toggle('is-playing', !au.paused);
@@ -560,6 +562,7 @@
       }
     }
     if (playBtn) playBtn.addEventListener('click', togglePlay);
+    if (heroBtn) heroBtn.addEventListener('click', togglePlay);
     if (miniPlay) miniPlay.addEventListener('click', togglePlay);
     if (prevBtn) prevBtn.addEventListener('click', function(){ loadTrack(idx - 1, !au.paused); });
     if (nextBtn) nextBtn.addEventListener('click', function(){ loadTrack(idx + 1, true); });

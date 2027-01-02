@@ -217,6 +217,11 @@ html[lang="en"] .main-nav a{padding:12px 5px}
 .article-tools button,.article-tools a.toolbtn{font-family:var(--sans);font-size:14px;border:0;border-bottom:1px solid var(--line2);background:none;color:var(--ink2);border-radius:0;padding:12px 10px;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 .article-tools button:hover,.article-tools a.toolbtn:hover{border-color:var(--gold-text)}
 .article-tools button[aria-pressed="true"]{color:var(--gold-text);border-bottom:2px solid var(--gold);font-weight:700}
+.hero-listen{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin:24px 0 2px;font-family:var(--sans)}
+.hero-listen button{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;font-weight:700;cursor:pointer;white-space:nowrap}
+.hero-listen button .hl-min{font-weight:400;opacity:.75;font-variant-numeric:tabular-nums}
+.hero-listen a{display:inline-flex;align-items:center;min-height:52px;color:var(--ink2);font-size:15px;text-decoration:none;border-bottom:1px solid var(--line2);white-space:nowrap}
+.hero-listen a:hover{border-color:var(--gold-text)}
 .share-row{margin:32px 0 8px;align-items:center}
 .share-label{font-family:var(--sans);font-size:13.5px;color:var(--muted);margin-right:4px}
 .toc{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);margin:28px 0}
@@ -243,7 +248,7 @@ html[lang="en"] .main-nav a{padding:12px 5px}
 .toc.toc-rail a[aria-current="true"]{color:var(--ink);font-weight:700}
 }
 .article-body h2{scroll-margin-top:112px}
-.article-body{font-size:var(--art-size,19px);line-height:1.95}
+.article-body{font-size:var(--art-size,19px);line-height:1.95;scroll-margin-top:96px}
 .article-body h2{font-size:26px;margin:44px 0 14px;line-height:1.4}
 @media(max-width:640px){.article-body h2{font-size:22px}}
 .article-body h2 .chno{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.3em;color:var(--gold-text);margin-bottom:6px}
@@ -653,7 +658,7 @@ body.dark-read .bottom-nav{background:#151613;border-color:#2C2C28}
 }
 /* ---------- print / save as PDF: hide chrome, keep title/body/figures/cross-era/sources, force light ---------- */
 @media print{
-  .site-header,.bottom-nav,.progress,.progress-label,.audio-player,.ap-mini,.resume-listen,.article-tools,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links,.shelf-buy,.books-buy-note,.cross-ref,.like-row,.crosslink,.discuss,.next-read{display:none!important}
+  .site-header,.bottom-nav,.progress,.progress-label,.audio-player,.ap-mini,.resume-listen,.article-tools,.hero-listen,.resume-bar,.toc,.rel,.pager,.site-footer,.to-top,.mobile-nav,.crumbs,.series-block,.back-link,.buy-links,.shelf-buy,.books-buy-note,.cross-ref,.like-row,.crosslink,.discuss,.next-read{display:none!important}
   body{background:#fff!important;color:#000!important}
   :root,body.dark-read,body.warm-paper{--paper:#fff;--paper2:#fff;--card:#fff;--ink:#000;--ink2:#222;--muted:#555;--line:#999;--line2:#888;--gold:#7a5c14;--gold-text:#7a5c14;--green:#000}
   body.dark-read a,body.warm-paper a{color:#000}
